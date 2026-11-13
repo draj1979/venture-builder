@@ -30,8 +30,8 @@ export const portfolioData = [
   {
     name: "SmartLeads",
     category: "Marketing",
-    problem: "Manual lead generation is time-consuming and inefficient.",
-    description: "An intelligent lead generation system that identifies potential customers, extracts contact information, and automatically initiates multi-channel outreach campaigns",
+    problem: "Businesses struggle to close track potential leads and problems of existing customers.",
+    description: "Smartleads is an AI-powered platform that helps businesses to communicate with  potential leads and solve problems of existing customers in a more efficient and effective way.",
     url: "https://www.smartleads.in"
   },
   {
@@ -76,20 +76,8 @@ export const portfolioData = [
     description: "BeatSolo transforms any song into a karaoke-ready track instantly using advanced AI technology",
     url: "https://beatsolo.vercel.app/"
   },
-  {
-    name: "HireStack",
-    category: "HR",
-    problem: "Recruitment process is time-consuming and inefficient.",
-    description: "A comprehensive AI interviewer that analyses job descriptions, posts across multiple portals, screens applications, shortlists candidates based on criteria, and conducts preliminary interviews autonomously.",
-    url: "https://hirestack-three.vercel.app/"
-  },
-  {
-    name: "BrandSetu",
-    category: "Marketing",
-    problem: "Marketing team are overwhelmed by growing social media interactions and content creation.",
-    description: "BrandSetu empowers businesses to achieve consistent brand messaging, dynamic content generation, efficient social media presence, and data-driven insights without the overhead of manual processes.",
-    url: "https://brandsetu.vercel.app/"
-  },
+ 
+
   {
     name: "AlphaGem",
     category: "Stock Market",
@@ -104,34 +92,16 @@ export const portfolioData = [
     description: "FixMyIssue allows users to register complaints and then leverages AI to manage the entire follow-up process, eliminating the frustration of endless customer service calls",
     url: "https://www.fixmyissue.in"
   },
+
   {
-    name: "AppSetu",
-    category: "Infrastructure",
-    problem: "Developers in India struggle to integrate with government DPI interfaces",
-    description: "AppSetu streamlines access to critical services like Aadhaar, UPI, DigiLocker, and eSign, accelerating innovation and fostering a new era of digital solutions for India",
-    url: "https://appsetu.vercel.app/"
-  },
-  {
-    name: "Voigents",
+    name: "Boliye",
     category: "Voice AI",
     problem: "Businesses struggle to quickly launch voice agent for their needs.",
-    description: "Voigents provide drag and drop capability to business to configure their Voice agents.",
-    url: "https://www.voigents.com"
+    description: "Boliye provide drag and drop capability to business to configure their Voice agents.",
+    url: "https://www.boliye.world"
   },
-  {
-    name: "NewsReel",
-    category: "Data",
-    problem: "Users find it boring to read news articles",
-    description: "NewsReel is a dynamic news app where users discover trending news through engaging animated shorts",
-    url: "https://www.vartaverse.in"
-  },
-  {
-    name: "EduSolve",
-    category: "Education",
-    problem: "Students find it boring to practice maths via textbooks",
-    description: "EduSolve revolutionizes math practice by providing an intelligent, interactive AI agent accessible via phone or laptop",
-    url: "https://edusolve-zeta.vercel.app/"
-  },
+  
+ 
   {
     name: "GharSe",
     category: "Food",
@@ -146,20 +116,8 @@ export const portfolioData = [
     description: "RasoiMate is a voice-activated cooking assistant that provides real-time guidance whilst you prepare meals. ",
     url: "https://rasoimate.com"
   },
-  {
-    name: "Blinderville",
-    category: "Dating",
-    problem: "Users often lose trust and get frustrated by fake profiles on dating websites",
-    description: "Blinderville addresses the superficiality plaguing modern dating apps by prioritising intellectual and emotional connection over physical appearance",
-    url: "https://blinderville-six.vercel.app/"
-  },
-  {
-    name: "Scanly",
-    category: "Networking",
-    problem: "Professionals often miss valuable connections after they lose business cards",
-    description: "Scanly eliminates the chaos of managing physical business cards by transforming them into organised digital contacts in their phone",
-    url: "https://scanly.biz"
-  },
+  
+
   {
     name: "StaffStream",
     category: "Digital Marketing",
