@@ -1,5 +1,40 @@
 export const portfolioData = [
   {
+    name: "SmartLeads",
+    category: "Marketing",
+    problem: "Businesses struggle to close track potential leads and problems of existing customers.",
+    description: "Smartleads is an AI-powered platform that helps businesses to communicate with  potential leads and solve problems of existing customers in a more efficient and effective way.",
+    url: "https://www.smartleads.in"
+  },
+  {
+    name: "Boliye",
+    category: "Voice AI",
+    problem: "Businesses struggle to quickly launch voice agent for their needs.",
+    description: "Boliye provide drag and drop capability to business to configure their Voice agents.",
+    url: "https://www.boliye.world"
+  },
+  {
+    name: "Setu",
+    category: "Real Estate",
+    problem: "Real Estate builders face challenges in selling their inventory and connecting with potential buyers effectively",
+    description: "Setu is a whatsapp based AI Sales agent that handles sales inquiries, provides property information, and assists in lead generation for real estate builders",
+    url: "https://www.gosetu.co"
+  },
+  {
+    name: "StaffStream",
+    category: "Digital Marketing",
+    problem: "Businesses struggle to manage their social media presence and engage with their audience effectively",
+    description: "StaffStream is a comprehensive digital marketing platform that helps businesses streamline their social media management and boost audience engagement",
+    url: "https://staffstream.in/"
+  },
+  {
+    name: "RecceMaster",
+    category: "Digital Marketing",
+    problem: "Marketing agencies find it difficult to organize recce for new sites",
+    description: "RecceMaster helps marketing agencies streamline the process of organizing recce for new sites, providing a comprehensive platform to manage and coordinate site visits efficiently",
+    url: "https://recce-platform-2026.web.app/"
+  },
+  {
     name: "LawGIQ",
     category: "LegalTech",
     problem: "Lawyers have to do a lot of repetitive work in documentation and legal research",
@@ -14,25 +49,11 @@ export const portfolioData = [
     url: "https://cliniq-w97y.vercel.app/"
   },
   {
-    name: "Setu",
-    category: "Real Estate",
-    problem: "Real Estate builders face challenges in selling their inventory and connecting with potential buyers effectively",
-    description: "Setu is a whatsapp based AI Sales agent that handles sales inquiries, provides property information, and assists in lead generation for real estate builders",
-    url: "https://www.gosetu.co"
-  },
-  {
     name: "Classense",
     category: "Education",
     problem: "Students who miss a class or lecture find it difficult to catch up with the missed content and concepts",
     description: "Classense is a platform where students can interact with their teachers avatars and catchup on missed lectures.",
     url: "https://www.classense.in"
-  },
-  {
-    name: "SmartLeads",
-    category: "Marketing",
-    problem: "Businesses struggle to close track potential leads and problems of existing customers.",
-    description: "Smartleads is an AI-powered platform that helps businesses to communicate with  potential leads and solve problems of existing customers in a more efficient and effective way.",
-    url: "https://www.smartleads.in"
   },
   {
     name: "Alertwise",
@@ -93,13 +114,6 @@ export const portfolioData = [
     url: "https://www.fixmyissue.in"
   },
 
-  {
-    name: "Boliye",
-    category: "Voice AI",
-    problem: "Businesses struggle to quickly launch voice agent for their needs.",
-    description: "Boliye provide drag and drop capability to business to configure their Voice agents.",
-    url: "https://www.boliye.world"
-  },
   
  
   {
@@ -117,20 +131,5 @@ export const portfolioData = [
     url: "https://rasoimate.com"
   },
   
-
-  {
-    name: "StaffStream",
-    category: "Digital Marketing",
-    problem: "Businesses struggle to manage their social media presence and engage with their audience effectively",
-    description: "StaffStream is a comprehensive digital marketing platform that helps businesses streamline their social media management and boost audience engagement",
-    url: "https://staffstream.in/"
-  },
-  {
-    name: "RecceMaster",
-    category: "Digital Marketing",
-    problem: "Marketing agencies find it difficult to organize recce for new sites",
-    description: "RecceMaster helps marketing agencies streamline the process of organizing recce for new sites, providing a comprehensive platform to manage and coordinate site visits efficiently",
-    url: "https://recce-platform-2026.web.app/"
-  }
 
 ];
