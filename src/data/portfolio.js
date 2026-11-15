@@ -2,134 +2,127 @@ export const portfolioData = [
   {
     name: "SmartLeads",
     category: "Marketing",
-    problem: "Businesses struggle to close track potential leads and problems of existing customers.",
-    description: "Smartleads is an AI-powered platform that helps businesses to communicate with  potential leads and solve problems of existing customers in a more efficient and effective way.",
+    problem: "Businesses lose revenue when promising leads slip through the cracks and existing customers wait too long for answers.",
+    description: "SmartLeads is an AI-powered engagement platform that follows up with prospects instantly, qualifies them, and resolves customer queries around the clock, so teams close more deals and keep customers happier with less manual effort.",
     url: "https://www.smartleads.in"
   },
   {
     name: "Boliye",
     category: "Voice AI",
-    problem: "Businesses struggle to quickly launch voice agent for their needs.",
-    description: "Boliye provide drag and drop capability to business to configure their Voice agents.",
+    problem: "Launching a voice agent usually takes engineering teams and months of work, putting it out of reach for most businesses.",
+    description: "Boliye lets businesses design, configure, and deploy their own voice agents with a simple drag-and-drop builder. No code and no long integrations, just conversational AI that is live in minutes.",
     url: "https://www.boliye.world"
   },
   {
     name: "Setu",
     category: "Real Estate",
-    problem: "Real Estate builders face challenges in selling their inventory and connecting with potential buyers effectively",
-    description: "Setu is a whatsapp based AI Sales agent that handles sales inquiries, provides property information, and assists in lead generation for real estate builders",
+    problem: "Real estate builders struggle to respond to every buyer enquiry quickly, and slow follow-ups mean unsold inventory and lost leads.",
+    description: "Setu is a WhatsApp-based AI sales agent for real estate builders. It answers buyer questions, shares property details, qualifies leads, and hands warm prospects to the sales team, all in the channel buyers already use.",
     url: "https://www.gosetu.co"
   },
   {
     name: "StaffStream",
     category: "Digital Marketing",
-    problem: "Businesses struggle to manage their social media presence and engage with their audience effectively",
-    description: "StaffStream is a comprehensive digital marketing platform that helps businesses streamline their social media management and boost audience engagement",
+    problem: "Managing a consistent social media presence across platforms is time-consuming, and many businesses fail to turn it into real audience engagement.",
+    description: "StaffStream is a digital marketing platform that brings social media planning, publishing, and engagement into one workflow, helping businesses stay active, grow their audience, and spend less time on routine management.",
     url: "https://staffstream.in/"
   },
   {
     name: "RecceMaster",
     category: "Digital Marketing",
-    problem: "Marketing agencies find it difficult to organize recce for new sites",
-    description: "RecceMaster helps marketing agencies streamline the process of organizing recce for new sites, providing a comprehensive platform to manage and coordinate site visits efficiently",
+    problem: "Marketing agencies lose time and accuracy coordinating site recces for new campaigns across scattered calls, chats, and spreadsheets.",
+    description: "RecceMaster is a single platform for planning, assigning, and tracking site recces. Agencies can coordinate field teams, collect site details in one place, and move from survey to execution faster.",
     url: "https://recce-platform-2026.web.app/"
   },
   {
     name: "LawGIQ",
     category: "LegalTech",
-    problem: "Lawyers have to do a lot of repetitive work in documentation and legal research",
-    description: "LawGIQ is an innovative AI-powered platform designed to be a comprehensive legal assistant for lawyers and law firms",
+    problem: "Lawyers spend a large share of their billable hours on repetitive drafting, documentation, and legal research.",
+    description: "LawGIQ is an AI legal assistant for lawyers and law firms. It speeds up research, drafting, and document review, freeing legal professionals to focus on strategy, advocacy, and their clients.",
     url: "https://www.lawgiq.in"
   },
   {
     name: "ClinIQ",
     category: "HealthTech",
-    problem: "Doctors find it difficult to track their patients records and extract insights from it",
-    description: "ClinIQ is an advanced AI-powered platform designed to empower doctors and medical professionals. It acts as an intelligent copilot, streamlining clinical workflows, enhancing diagnostic accuracy, and ultimately improving the quality and efficiency of patient care",
+    problem: "Doctors work with fragmented patient records and have little time to find the insights that matter before each consultation.",
+    description: "ClinIQ is an AI copilot for doctors and clinicians. It organizes patient records, surfaces key insights, and streamlines clinical workflows, supporting better decisions and higher-quality, more efficient patient care.",
     url: "https://cliniq-w97y.vercel.app/"
   },
   {
     name: "Classense",
     category: "Education",
-    problem: "Students who miss a class or lecture find it difficult to catch up with the missed content and concepts",
-    description: "Classense is a platform where students can interact with their teachers avatars and catchup on missed lectures.",
+    problem: "Students who miss a lecture struggle to catch up, and often fall behind on concepts that later lessons build on.",
+    description: "Classense lets students learn from an AI avatar of their own teacher. They can revisit missed lectures, ask questions, and clear doubts in a familiar voice and style, on their own schedule.",
     url: "https://www.classense.in"
   },
   {
     name: "Alertwise",
     category: "Security",
-    problem: "Security teams struggle to manage alerts and respond to threats in real-time.",
-    description: "Alertwise is an AI-powered copilot designed to supercharge IT security teams, streamlining operations and enhancing threat detection and response capabilities",
+    problem: "Security teams are flooded with alerts, and the signal that matters gets buried, which slows response to real threats.",
+    description: "Alertwise is an AI copilot for IT security teams. It triages and prioritizes alerts, adds context, and guides responses, improving threat detection and shortening the time from alert to action.",
     url: "https://alertwise-five.vercel.app/"
   },
   {
     name: "AutoReel",
     category: "Marketing",
-    problem: "Manual content creation is time-consuming and inefficient.",
-    description: "AutoReel empowers marketing teams to streamline their content strategy, automating the generation and posting of engaging content across all major social media platform",
+    problem: "Creating fresh content for every platform by hand is slow and costly, and it makes consistent posting hard to sustain.",
+    description: "AutoReel helps marketing teams automate their content engine. It generates engaging short-form content and publishes it across major social platforms, keeping brands consistently present without the manual grind.",
     url: "https://autoreel-two.vercel.app/"
   },
   {
     name: "HouseTap",
     category: "Home Service",
-    problem: "Users struggle to find trustworthy gig workers nearby for services requirements (carpenter, plumber, electrician, etc) at home",
-    description: "HouseTap is revolutionising the home services industry by creating a reliable, efficient marketplace connecting skilled workers directly with homeowners",
+    problem: "Homeowners find it hard to locate trustworthy, skilled carpenters, plumbers, and electricians nearby when they need them.",
+    description: "HouseTap is a home services marketplace that connects homeowners directly with skilled local workers. It makes booking reliable and quick, and gives workers a steady stream of nearby jobs.",
     url: "https://www.housetap.in"
   },
   {
     name: "VitalIQ",
     category: "Health",
-    problem: "Patients often miss their health records and end up doing repetitive tests during doctor visits",
-    description: "VitalIQ consolidates all your medical records, prescriptions, lab reports, and health data into one secure, accessible platform while also providing AI powered insights and recommendations on food habits, activities and medicines",
-    url: "https://www.vitaliq.in "
+    problem: "Patients lose track of their medical history, so doctor visits often involve repeated tests and incomplete context.",
+    description: "VitalIQ brings medical records, prescriptions, lab reports, and health data together in one secure place. AI-powered insights and recommendations on diet, activity, and medication help people stay informed and in control of their health.",
+    url: "https://www.vitaliq.in"
   },
   {
     name: "MindSetu",
     category: "Spiritual",
-    problem: "Users feel bored of watching videos and listening to audio. They want to interact with spiritual gurus.",
-    description: "MindSetu offers a unique platform where users can engage with AI avatars of spiritual gurus from diverse traditions, receiving personalized guidance, advice, and insights tailored to their journey.",
+    problem: "Passive videos and audio only go so far. Seekers want a real, two-way conversation with spiritual guidance.",
+    description: "MindSetu lets users talk with AI avatars of spiritual gurus from diverse traditions, receiving personalized guidance, advice, and reflections shaped around their own journey.",
     url: "https://www.themindsetu.com"
   },
   {
     name: "BeatSolo",
     category: "Music",
-    problem: "Karaoke is very expensive and users struggle to find the karaoke version of the song they want instantly",
-    description: "BeatSolo transforms any song into a karaoke-ready track instantly using advanced AI technology",
+    problem: "Karaoke is expensive, and finding a good karaoke version of a specific song is often slow or impossible.",
+    description: "BeatSolo uses AI to turn any song into a karaoke-ready track instantly, so anyone can sing along to the exact song they want, whenever they want.",
     url: "https://beatsolo.vercel.app/"
   },
- 
-
   {
     name: "AlphaGem",
     category: "Stock Market",
-    problem: "Retail investors find it difficult to do in-depth research on companies that they want to invest",
-    description: "AlphaGem is an advanced platform that leverages artificial intelligence to provide retail investors with in-depth research and analysis on companies they want to invest in",
+    problem: "Retail investors lack the time and tools to research companies in depth, so they often invest on tips and headlines.",
+    description: "AlphaGem uses AI to deliver in-depth research and analysis on listed companies, giving retail investors clear, structured insight to make more confident investment decisions.",
     url: "https://www.alphagem.in"
   },
   {
     name: "FixMyIssue",
     category: "Customer Care",
-    problem: "Users find it frustrating to follow up with customer care for small issues",
-    description: "FixMyIssue allows users to register complaints and then leverages AI to manage the entire follow-up process, eliminating the frustration of endless customer service calls",
+    problem: "Chasing customer care over small issues means repeated calls, long waits, and a lot of frustration.",
+    description: "FixMyIssue lets users register a complaint once and hands the follow-up to AI. It keeps pressing until the issue is resolved, ending the cycle of endless customer service calls.",
     url: "https://www.fixmyissue.in"
   },
-
-  
- 
   {
     name: "GharSe",
     category: "Food",
-    problem: "Working professionals find it difficult to find nearby tiffin providers who can provide them home cooked meals",
-    description: "GharSe is an innovative digital marketplace connecting individuals with a network of local tiffin providers, bringing the comfort and authenticity of home-cooked meals right to their doorstep",
+    problem: "Working professionals struggle to find reliable nearby tiffin services that offer fresh, home-cooked meals.",
+    description: "GharSe is a marketplace that connects people with local tiffin providers, bringing the comfort and authenticity of home-cooked food to their doorstep, and giving home chefs a way to grow.",
     url: "https://gharse-ruddy.vercel.app/"
   },
   {
     name: "RasoiMate",
     category: "Food",
-    problem: "Users find it difficult to follow the recipes in YouTube videos. They want an interactive assistant",
-    description: "RasoiMate is a voice-activated cooking assistant that provides real-time guidance whilst you prepare meals. ",
+    problem: "Following a recipe from a YouTube video means constant pausing and rewinding with messy hands, and there is no one to answer questions.",
+    description: "RasoiMate is a voice-activated cooking assistant that guides you step by step in real time. Ask questions, get answers, and cook hands-free.",
     url: "https://rasoimate.com"
   },
-  
-
 ];
