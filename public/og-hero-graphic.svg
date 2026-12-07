@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="glow" cx="75%" cy="50%" r="55%">
+      <stop offset="0" stop-color="#64748b" stop-opacity=".22" />
+      <stop offset="1" stop-color="#0a0a0a" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="headline" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fff" />
+      <stop offset="1" stop-color="#cbd5e1" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#0a0a0a" />
+  <rect width="1200" height="630" fill="url(#glow)" />
+  <g font-family="Inter, Arial, sans-serif">
+    <text x="72" y="86" fill="#f8fafc" font-size="25" font-weight="700">Kartavya Technology</text>
+    <rect x="72" y="126" width="212" height="34" rx="5" fill="#111827" stroke="#475569" />
+    <circle cx="91" cy="143" r="4" fill="#cbd5e1" />
+    <text x="105" y="148" fill="#cbd5e1" font-size="13" font-weight="600">DIGITAL TRANSFORMATION WITH AI</text>
+    <text x="72" y="236" fill="url(#headline)" font-size="48" font-weight="700">AI for India's</text>
+    <text x="72" y="294" fill="url(#headline)" font-size="48" font-weight="700">Small Businesses,</text>
+    <text x="72" y="352" fill="#cbd5e1" font-size="48" font-weight="700">Without the Effort.</text>
+    <text x="72" y="405" fill="#94a3b8" font-size="19">Ready-to-use AI that helps businesses answer</text>
+    <text x="72" y="434" fill="#94a3b8" font-size="19">customers, win sales and build their brand.</text>
+  </g>
+
+  <g transform="translate(660 70) scale(1.04)" font-family="Inter, Arial, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+    <g fill="none" stroke="#cbd5e1" stroke-opacity=".8" stroke-width="1.5">
+      <path d="M240 184V88" />
+      <path d="M289 212l83-48" />
+      <path d="M289 268l83 48" />
+      <path d="M240 296v96" />
+      <path d="M191 268l-83 48" />
+      <path d="M191 212l-83-48" />
+    </g>
+    <g fill="#111827" stroke="#475569" stroke-width="1.5">
+      <rect x="164" y="40" width="152" height="48" rx="9" />
+      <rect x="316" y="128" width="152" height="48" rx="9" />
+      <rect x="316" y="304" width="152" height="48" rx="9" />
+      <rect x="164" y="392" width="152" height="48" rx="9" />
+      <rect x="12" y="304" width="152" height="48" rx="9" />
+      <rect x="12" y="128" width="152" height="48" rx="9" />
+      <circle cx="240" cy="240" r="56" fill="#1e293b" stroke="#cbd5e1" stroke-width="2" />
+      <circle cx="240" cy="240" r="70" fill="none" stroke="#cbd5e1" stroke-opacity=".45" />
+      <circle cx="240" cy="240" r="82" fill="none" stroke="#cbd5e1" stroke-opacity=".22" />
+    </g>
+    <g fill="#cbd5e1" font-size="13" font-weight="600">
+      <text x="205" y="68">CRM</text>
+      <text x="356" y="156">ERP</text>
+      <text x="356" y="332">APIs</text>
+      <text x="205" y="420">Employees</text>
+      <text x="42" y="332">Databases</text>
+      <text x="28" y="156">Knowledge Base</text>
+      <text x="212" y="266" fill="#f8fafc" font-size="14">AI Agent</text>
+    </g>
+    <g fill="#e2e8f0">
+      <circle cx="240" cy="222" r="5" />
+      <circle cx="256" cy="216" r="3" />
+      <circle cx="223" cy="218" r="3" />
+      <circle cx="242" cy="239" r="3" />
+    </g>
+  </g>
+</svg>
