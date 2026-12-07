@@ -1,7 +1,7 @@
 // WhatsApp bot contact details. Number is in international format, digits only.
-export const WHATSAPP_NUMBER = '917795691794';
+export const WHATSAPP_NUMBER = '919180390353';
 
-export const WHATSAPP_DISPLAY_NUMBER = '+91 77956 91794';
+export const WHATSAPP_DISPLAY_NUMBER = '+91-9180390353';
 
 export const WHATSAPP_DEFAULT_MESSAGE =
     "Hi Kartavya Technology — I'd like to know how AI can help my business.";
