@@ -1,4 +1,4 @@
-/* CompanyCard.css */
+/* ProductCard.css */
 .card-wrapper {
     background: var(--bg-secondary);
     border: 1px solid var(--border-color);
@@ -13,12 +13,6 @@
 .card-wrapper:hover {
     border-color: var(--accent-primary);
     transform: translateY(-2px);
-}
-
-.card-link {
-    text-decoration: none;
-    color: inherit;
-    cursor: pointer;
 }
 
 .card-header {
@@ -66,4 +60,11 @@
     color: var(--text-secondary);
     font-size: 0.95rem;
     line-height: 1.5;
+}
+
+.card-cta {
+    margin-top: auto;
+    color: var(--accent-primary);
+    font-size: 0.875rem;
+    font-weight: 500;
 }

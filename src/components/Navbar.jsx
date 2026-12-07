@@ -2,6 +2,14 @@ import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import './Navbar.css';
 
+const navItems = [
+    { path: '/', label: 'Home' },
+    { path: '/solutions', label: 'Solutions' },
+    { path: '/how-it-works', label: 'How It Works' },
+    { path: '/about', label: 'About' },
+    { path: '/contact', label: 'Contact' },
+];
+
 const Navbar = () => {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
     const location = useLocation();
@@ -48,23 +56,16 @@ const Navbar = () => {
                 </button>
 
                 <nav className={`nav-links ${isMenuOpen ? 'open' : ''}`}>
-                    {['/', '/model', '/portfolio', '/build', '/about', '/contact'].map((path) => {
-                        const label = path === '/' ? 'Home' :
-                            path === '/model' ? 'Model' :
-                                path === '/portfolio' ? 'Portfolio' :
-                                    path === '/build' ? 'Build With Us' :
-                                        path === '/about' ? 'About' : 'Contact';
-                        return (
-                            <Link
-                                key={path}
-                                to={path}
-                                className="nav-link"
-                                style={isActive(path)}
-                            >
-                                {label}
-                            </Link>
-                        );
-                    })}
+                    {navItems.map(({ path, label }) => (
+                        <Link
+                            key={path}
+                            to={path}
+                            className="nav-link"
+                            style={isActive(path)}
+                        >
+                            {label}
+                        </Link>
+                    ))}
                 </nav>
             </div>
         </header>

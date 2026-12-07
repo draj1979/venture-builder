@@ -1,9 +1,8 @@
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
 import Layout from './components/Layout';
 import Home from './pages/Home';
-import Model from './pages/Model';
-import Portfolio from './pages/Portfolio';
-import BuildWithUs from './pages/BuildWithUs';
+import Solutions from './pages/Solutions';
+import HowItWorks from './pages/HowItWorks';
 import About from './pages/About';
 import ScrollToTop from './components/ScrollToTop';
 
@@ -16,11 +15,11 @@ function App() {
       <Layout>
         <Routes>
           <Route path="/" element={<Home />} />
-          <Route path="/model" element={<Model />} />
-          <Route path="/portfolio" element={<Portfolio />} />
-          <Route path="/build" element={<BuildWithUs />} />
+          <Route path="/solutions" element={<Solutions />} />
+          <Route path="/how-it-works" element={<HowItWorks />} />
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </Layout>
     </Router>

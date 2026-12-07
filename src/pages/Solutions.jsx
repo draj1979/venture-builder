@@ -1,38 +1,37 @@
-import { portfolioData } from '../data/portfolio';
-import CompanyCard from '../components/CompanyCard';
+import { products } from '../data/products';
+import ProductCard from '../components/ProductCard';
 import SEO from '../components/SEO';
 
-const Portfolio = () => {
+const Solutions = () => {
     return (
         <div className="container section-padding">
             <SEO
-                title="Portfolio"
-                description="Explore Inferex's portfolio of 26 AI-first companies built, operated, and positioned for global scale."
-                canonical="/portfolio"
+                title="AI Solutions"
+                description="AI products from Inferex for sales, customer support, social media, DPDP compliance, housing societies, schools, investing and health."
+                canonical="/solutions"
             />
             <div style={{ maxWidth: '600px', marginBottom: '4rem' }}>
                 <h1 style={{
                     fontSize: 'clamp(2.5rem, 8vw, 3.5rem)',
                     marginBottom: '1rem',
                     letterSpacing: '-1px'
-                }}>Portfolio</h1>
+                }}>Solutions</h1>
                 <p style={{
                     fontSize: '1.25rem',
                     color: 'var(--text-secondary)',
                     lineHeight: '1.6'
                 }}>
-                    26 companies built, operated, and positioned for scale.
-                    Focused on solving real problems with applied AI.
+                    AI products we have built for businesses, communities and individuals in India.
                 </p>
             </div>
 
             <div className="grid-cols-3">
-                {portfolioData.map((company, index) => (
-                    <CompanyCard key={index} {...company} />
+                {products.map((product) => (
+                    <ProductCard key={product.name} {...product} />
                 ))}
             </div>
         </div>
     );
 };
 
-export default Portfolio;
+export default Solutions;

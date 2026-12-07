@@ -21,16 +21,16 @@ const Contact = () => {
         <main className="contact-page">
             <SEO
                 title="Contact Us"
-                description="Get in touch with Inferex AI for partnerships, ventures, or inquiries about AI-first company building."
+                description="Talk to Inferex about adopting AI in your business."
                 canonical="/contact"
             />
             <section className="contact-hero section-padding">
                 <div className="container">
                     <div className="hero-content text-center">
-                        <h1 className="hero-title">Let's Build the Future Together</h1>
+                        <h1 className="hero-title">Let's Bring AI to Your Business</h1>
                         <p className="hero-subtitle">
-                            Whether you're a founder with a vision or an investor looking for the next big thing,
-                            we're here to talk.
+                            Tell us what is taking your time or costing you customers,
+                            and we will help you find the right solution.
                         </p>
                     </div>
                 </div>
@@ -41,16 +41,16 @@ const Contact = () => {
                     <div className="contact-grid">
                         <div className="contact-info">
                             <div className="info-card">
-                                <h3>Interested in Building?</h3>
-                                <p>We are always on the lookout for visionary founders and world-class talent to join our studio.</p>
+                                <h3>Email Us</h3>
+                                <p>Write to us about our products, pricing or partnerships.</p>
                                 <a href="mailto:hello@kartavyatech.com" className="info-link">hello@kartavyatech.com</a>
                             </div>
 
                             <div className="info-card">
                                 <h3>Chat on WhatsApp</h3>
-                                <p>Message our assistant for a quick answer on ventures, partnerships, or how the studio works.</p>
+                                <p>Message our assistant for a quick answer about our products and how to get started.</p>
                                 <a
-                                    href={whatsappLink('Hi Inferex AI — I came from your contact page and have a question.')}
+                                    href={whatsappLink('Hi Inferex — I came from your contact page and have a question.')}
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="info-link whatsapp-link"
@@ -69,7 +69,7 @@ const Contact = () => {
                         <div className="calendly-section">
                             <div className="calendly-card">
                                 <h3>Schedule a Meeting</h3>
-                                <p className="text-secondary mb-4">Select a time that works best for you to discuss your venture or ideas.</p>
+                                <p className="text-secondary mb-4">Select a time that works best for you to discuss your business.</p>
                                 {/* Calendly inline widget */}
                                 <div
                                     className="calendly-inline-widget"

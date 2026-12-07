@@ -1,47 +1,48 @@
 import SEO from '../components/SEO';
-import './Model.css';
+import { whatsappLink } from '../data/whatsapp';
+import './HowItWorks.css';
 
-const Model = () => {
-    const steps = [
-        {
-            num: "01",
-            title: "Ideation & Validation",
-            desc: "We identify high-value problems in specific domains. We test rigorous hypotheses before writing a line of code."
-        },
-        {
-            num: "02",
-            title: "Core Team Assembly",
-            desc: "We assign a Founding Entrepreneur in Residence (EIR) and a technical lead from our internal talent pool."
-        },
-        {
-            num: "03",
-            title: "MVP & Traction",
-            desc: "We build the product leveraging our pre-built AI functional blocks. Speed to market is our currency."
-        },
-        {
-            num: "04",
-            title: "Spin-out & Scale",
-            desc: "Once product-market fit is visible, the venture spins out as an independent entity with Inferex holding equity."
-        }
-    ];
+const steps = [
+    {
+        num: "01",
+        title: "Tell Us Your Problem",
+        desc: "Message us on WhatsApp or book a call. Describe what is taking your time or costing you customers, in plain words."
+    },
+    {
+        num: "02",
+        title: "We Recommend a Solution",
+        desc: "We match the problem to the right AI product, and tell you what we need from you to get started."
+    },
+    {
+        num: "03",
+        title: "We Set It Up",
+        desc: "We help you configure the product around your business, so you do not need an in-house tech team."
+    },
+    {
+        num: "04",
+        title: "Go Live & Improve",
+        desc: "Start using it with your customers. We help you refine it as you learn what works."
+    }
+];
 
+const HowItWorks = () => {
     return (
         <div className="container section-padding">
             <SEO
-                title="Venture Builder Model"
-                description="Discover how Inferex AI systematically de-risks startup creation through deep operational control and repeatable execution playbooks."
-                canonical="/model"
+                title="How It Works"
+                description="How Inferex helps small businesses in India adopt AI with minimal effort, from the first conversation to going live."
+                canonical="/how-it-works"
             />
-            <div className="model-header">
-                <h1 className="model-title">The Venture Builder Model</h1>
+            <div className="steps-header">
+                <h1 className="steps-title">How It Works</h1>
                 <p style={{ fontSize: '1.25rem', color: 'var(--text-secondary)', lineHeight: '1.6' }}>
-                    We systematically de-risk startup creation. Unlike VCs who diversified risk across a portfolio, we concentrate risk and manage it through deep operational control and repeatable execution playbooks.
+                    Adopting AI should not mean a long project. Four simple steps take you from a problem to a working solution.
                 </p>
             </div>
 
-            <div className="model-steps">
-                {steps.map((step, i) => (
-                    <div key={i}>
+            <div className="steps-grid">
+                {steps.map((step) => (
+                    <div key={step.num}>
                         <span className="step-num">{step.num}</span>
                         <h3 style={{ fontSize: '1.5rem', marginBottom: '1rem' }}>{step.title}</h3>
                         <p style={{ color: 'var(--text-secondary)' }}>{step.desc}</p>
@@ -49,25 +50,17 @@ const Model = () => {
                 ))}
             </div>
 
-            <div className="comparison-box">
-                <h2 style={{ fontSize: '2rem', marginBottom: '2rem' }}>How We Differ</h2>
-                <div className="comparison-grid">
-                    <div>
-                        <h4 style={{ color: 'var(--accent-primary)', marginBottom: '0.5rem' }}>vs Venture Studios</h4>
-                        <p style={{ color: 'var(--text-secondary)', fontSize: '0.95rem' }}>
-                            Most studios offer advice and mild support. We provide the actual engineering and product teams. We are builders, not just connectors.
-                        </p>
-                    </div>
-                    <div>
-                        <h4 style={{ color: 'var(--accent-primary)', marginBottom: '0.5rem' }}>vs IT Services</h4>
-                        <p style={{ color: 'var(--text-secondary)', fontSize: '0.95rem' }}>
-                            Service firms bill for time. We invest for equity. Our incentives are perfectly aligned with the long-term success of the venture.
-                        </p>
-                    </div>
-                </div>
+            <div className="cta-box">
+                <h2 style={{ fontSize: '2rem', marginBottom: '1rem' }}>Not Sure Where to Start?</h2>
+                <p style={{ color: 'var(--text-secondary)', marginBottom: '2rem' }}>
+                    Tell us about your business and we will suggest a first step.
+                </p>
+                <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
+                    Talk to Us on WhatsApp
+                </a>
             </div>
         </div>
     );
 };
 
-export default Model;
+export default HowItWorks;

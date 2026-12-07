@@ -15,19 +15,18 @@ No test suite is configured.
 
 ## Architecture
 
-This is the marketing/portfolio website for **Inferex AI**, a venture builder that co-builds AI-first companies. It is a React 19 SPA built with Vite, deployed on Vercel.
+This is the marketing website for **Inferex Pvt Ltd**, a digital transformation company that helps small businesses in India adopt AI. It is a React 19 SPA built with Vite, deployed on Vercel.
 
-**Routing** — `src/App.jsx` defines all routes via `react-router-dom`. Every route is wrapped in `<Layout>`, which renders `AnnouncementBanner → Navbar → <main> → Footer`.
+**Routing** — `src/App.jsx` defines all routes via `react-router-dom`. Every route is wrapped in `<Layout>`, which renders `AnnouncementBanner → Navbar → <main> → Footer → WhatsAppButton`.
 
 **Pages** (`src/pages/`):
-- `Home` — hero + 3 featured portfolio companies + manifesto teaser
-- `Portfolio` — full grid of all ventures using `CompanyCard`
-- `Model` — explains the venture builder model
-- `BuildWithUs` — intake/CTA page for founders
-- `About` — company manifesto/team page
-- `Contact` — contact form page
+- `Home` — hero + partners + 4 featured products
+- `Solutions` — full grid of products using `ProductCard`
+- `HowItWorks` — adoption steps for a small business
+- `About` — company, vision, team and partners
+- `Contact` — contact details and Calendly booking
 
-**Portfolio data** — all 25+ ventures are defined as a single exported array in `src/data/portfolio.js`. Each entry has `name`, `category`, `problem`, `description`, and `url`. Adding or editing a venture means editing only this file.
+**Product data** — all products are in `src/data/products.js`. Each entry has `name`, `category`, `problem`, `description`, and an optional `url` (without one, the card links to a WhatsApp enquiry). Home features the first 4 entries. Partner names are in `src/data/partners.js`.
 
 **SEO** — the `SEO` component (`src/components/SEO.jsx`) wraps `react-helmet-async`'s `<Helmet>`. Every page renders `<SEO title="..." description="..." canonical="/path" />` for meta tags and Open Graph. The base site URL is hardcoded as `https://kartavyatech.com` inside `SEO.jsx`.
 

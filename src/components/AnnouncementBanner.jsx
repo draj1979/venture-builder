@@ -11,8 +11,8 @@ const AnnouncementBanner = () => {
             <div className="announcement-inner">
                 <span className="announcement-badge">New</span>
                 <p className="announcement-text">
-                    Proud to announce that Inferex AI is now an official{' '}
-                    <strong>Anthropic Partner</strong>.
+                    Inferex is now in partnership with{' '}
+                    <strong>Anthropic, OpenAI and Meta</strong>.
                 </p>
             </div>
             <button

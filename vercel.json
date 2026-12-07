@@ -1,4 +1,9 @@
 {
+  "redirects": [
+    { "source": "/portfolio", "destination": "/solutions", "permanent": true },
+    { "source": "/model", "destination": "/how-it-works", "permanent": true },
+    { "source": "/build", "destination": "/contact", "permanent": true }
+  ],
   "rewrites": [
     { "source": "/((?!assets/|.*\\..*).*)", "destination": "/index.html" }
   ]
