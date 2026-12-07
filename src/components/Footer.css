@@ -3,7 +3,7 @@
     border-top: 1px solid var(--border-color);
     padding: 4rem 0;
     margin-top: auto;
-    background-color: var(--bg-primary);
+    background-color: rgba(15, 23, 42, 0.4);
 }
 
 .footer-grid {

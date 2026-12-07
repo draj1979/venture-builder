@@ -5,9 +5,14 @@
   --bg-secondary: #0f172a;
   --text-primary: #f8fafc;
   --text-secondary: #94a3b8;
+  --bg-card: #111827;
+  --text-muted: #64748b;
   --accent-primary: #3b82f6;
+  --accent-dim: #2563eb;
+  --accent-light: #60a5fa;
   --accent-glow: rgba(59, 130, 246, 0.5);
-  --border-color: #1e293b;
+  --border-color: #1f2937;
+  --radius: 10px;
   --font-main: 'Inter', system-ui, -apple-system, sans-serif;
   --transition-fast: 0.2s ease;
   --container-width: 1200px;
@@ -28,6 +33,15 @@ body {
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
   /* Prevent horizontal scroll */
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+::selection {
+  background: var(--accent-primary);
+  color: #ffffff;
 }
 
 a {
@@ -78,20 +92,20 @@ h6 {
   align-items: center;
   justify-content: center;
   padding: 0.75rem 1.5rem;
-  border-radius: 4px;
-  font-weight: 500;
+  border-radius: 8px;
+  font-weight: 600;
   font-size: 1rem;
   transition: all var(--transition-fast);
   white-space: nowrap;
 }
 
 .btn-primary {
-  background-color: var(--text-primary);
-  color: var(--bg-primary);
+  background-color: var(--accent-primary);
+  color: #ffffff;
 }
 
 .btn-primary:hover {
-  background-color: #cbd5e1;
+  background-color: var(--accent-dim);
   transform: translateY(-1px);
 }
 
@@ -101,7 +115,40 @@ h6 {
 }
 
 .btn-outline:hover {
-  background-color: var(--border-color);
+  border-color: var(--accent-primary);
+  background-color: rgba(59, 130, 246, 0.08);
+}
+
+.eyebrow {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-primary);
+}
+
+.card-surface {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius);
+}
+
+.bg-grid {
+  background-image:
+    linear-gradient(to right, var(--border-color) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--border-color) 1px, transparent 1px);
+  background-size: 56px 56px;
+}
+
+.fade-in-up {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+.fade-in-up.is-visible {
+  opacity: 1;
+  transform: translateY(0);
 }
 
 /* Responsive Grids */

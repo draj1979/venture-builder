@@ -3,6 +3,8 @@ import { products } from '../data/products';
 import ProductCard from '../components/ProductCard';
 import PartnerStrip from '../components/PartnerStrip';
 import SEO from '../components/SEO';
+import FadeIn from '../components/FadeIn';
+import AgentArchitectureGraphic from '../components/AgentArchitectureGraphic';
 import { whatsappLink } from '../data/whatsapp';
 import './Home.css';
 
@@ -16,18 +18,24 @@ const Home = () => {
                 description="Inferex is a digital transformation company that helps small businesses in India adopt AI with minimal effort."
                 canonical="/"
             />
-            <section className="hero-wrapper">
-                <h1 className="hero-headline">
-                    AI for India's Small Businesses, <span style={{ color: 'var(--accent-primary)' }}>Without the Effort</span>.
-                </h1>
-                <p className="hero-subline">
-                    Inferex is a digital transformation company. We help small businesses answer customers,
-                    win sales, build their brand and stay compliant with ready-to-use AI products.
-                </p>
-                <div className="hero-cta-group">
-                    <Link to="/solutions" className="btn btn-primary">Explore Solutions</Link>
-                    <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="btn btn-outline">Talk to Us on WhatsApp</a>
-                </div>
+            <section className="hero-wrapper bg-grid">
+                <FadeIn className="hero-copy">
+                    <p className="eyebrow">Digital Transformation with AI</p>
+                    <h1 className="hero-headline">
+                        AI for India's Small Businesses, <span style={{ color: 'var(--accent-primary)' }}>Without the Effort</span>.
+                    </h1>
+                    <p className="hero-subline">
+                        Inferex is a digital transformation company. We help small businesses answer customers,
+                        win sales, build their brand and stay compliant with ready-to-use AI products.
+                    </p>
+                    <div className="hero-cta-group">
+                        <Link to="/solutions" className="btn btn-primary">Explore Solutions</Link>
+                        <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="btn btn-outline">Talk to Us on WhatsApp</a>
+                    </div>
+                </FadeIn>
+                <FadeIn delay={150} className="hero-graphic">
+                    <AgentArchitectureGraphic />
+                </FadeIn>
             </section>
 
             <PartnerStrip />
