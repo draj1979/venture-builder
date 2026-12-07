@@ -13,6 +13,18 @@
     mask-image: linear-gradient(to bottom, #000 40%, transparent);
 }
 
+@media (max-width: 767px) {
+    .hero-wrapper.bg-grid {
+        -webkit-mask-image: none;
+        mask-image: none;
+    }
+
+    .hero-graphic {
+        width: calc(100% + 2rem);
+        margin-left: -1rem;
+    }
+}
+
 .hero-copy .eyebrow {
     margin-bottom: 1.25rem;
 }

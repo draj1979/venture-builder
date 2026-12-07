@@ -25,6 +25,22 @@
 
 @media (max-width: 767px) {
     .arch-glow {
-        display: none;
+        background: rgba(59, 130, 246, 0.22);
+        filter: blur(48px);
+    }
+
+    .arch-svg .kt-node rect {
+        fill: #17243a;
+        stroke: #334155;
+    }
+
+    .arch-svg .kt-node text {
+        fill: #e2e8f0;
+        font-size: 15px;
+    }
+
+    .arch-svg .kt-node svg {
+        width: 20px;
+        height: 20px;
     }
 }
