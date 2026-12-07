@@ -1,5 +1,5 @@
-import { FaAws } from 'react-icons/fa';
-import { SiAnthropic, SiGooglecloud, SiMeta, SiOpenai } from 'react-icons/si';
+import { FaAws, FaHeadset, FaPhoneAlt } from 'react-icons/fa';
+import { SiAnthropic, SiDeepgram, SiGooglecloud, SiMeta, SiOpenai } from 'react-icons/si';
 
 // Partners without a `Logo` show the first letter of their name instead.
 export const partners = [
@@ -35,16 +35,19 @@ export const partners = [
     },
     {
         name: 'Plivo',
+        Logo: FaPhoneAlt,
         technology: 'Voice and messaging APIs',
         benefit: 'Plivo provides programmable calling and messaging. That helps us connect AI agents to phone calls and text messages.',
     },
     {
         name: 'Exotel',
+        Logo: FaHeadset,
         technology: 'Cloud telephony for India',
         benefit: 'Exotel provides business calling and customer engagement services in India. That helps our voice agents answer and make calls on Indian phone numbers.',
     },
     {
         name: 'Deepgram',
+        Logo: SiDeepgram,
         technology: 'Speech recognition and voice',
         benefit: 'Deepgram turns speech into text and text into speech. That helps our voice agents understand callers and reply quickly.',
     },

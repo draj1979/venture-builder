@@ -46,16 +46,19 @@ const Navbar = () => {
                 </Link>
 
                 <button
+                    type="button"
                     className={`menu-btn ${isMenuOpen ? 'open' : ''}`}
                     onClick={() => setIsMenuOpen(!isMenuOpen)}
-                    aria-label="Toggle menu"
+                    aria-label={isMenuOpen ? 'Close menu' : 'Open menu'}
+                    aria-expanded={isMenuOpen}
+                    aria-controls="primary-navigation"
                 >
                     <span></span>
                     <span></span>
                     <span></span>
                 </button>
 
-                <nav className={`nav-links ${isMenuOpen ? 'open' : ''}`}>
+                <nav id="primary-navigation" className={`nav-links ${isMenuOpen ? 'open' : ''}`}>
                     {navItems.map(({ path, label }) => (
                         <Link
                             key={path}

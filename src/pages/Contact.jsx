@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { FaWhatsapp } from 'react-icons/fa';
+import { FaPhone, FaWhatsapp } from 'react-icons/fa';
 import SEO from '../components/SEO';
 import { WHATSAPP_DISPLAY_NUMBER, whatsappLink } from '../data/whatsapp';
 import './Contact.css';
@@ -57,6 +57,15 @@ const Contact = () => {
                                 >
                                     <FaWhatsapp aria-hidden="true" />
                                     {WHATSAPP_DISPLAY_NUMBER}
+                                </a>
+                            </div>
+
+                            <div className="info-card">
+                                <h3>Registered Address</h3>
+                                <p>B-Hive, 27th Main, HSR, Bangalore-560102</p>
+                                <a href="tel:080-64345206" className="info-link phone-link">
+                                    <FaPhone aria-hidden="true" />
+                                    080-64345206
                                 </a>
                             </div>
 

@@ -38,8 +38,6 @@ const Home = () => {
                 </FadeIn>
             </section>
 
-            <PartnerStrip />
-
             <section className="section-padding">
                 <div className="section-header">
                     <div>
@@ -55,6 +53,8 @@ const Home = () => {
                     ))}
                 </div>
             </section>
+
+            <PartnerStrip />
 
             <section className="section-padding manifesto-section">
                 <h2 className="section-title" style={{ marginBottom: '1.5rem' }}>No Tech Team Required.</h2>
