@@ -17,7 +17,7 @@ No test suite is configured.
 
 This is the marketing website for **Inferex Pvt Ltd**, a digital transformation company that helps small businesses in India adopt AI. It is a React 19 SPA built with Vite, deployed on Vercel.
 
-**Routing** — `src/App.jsx` defines all routes via `react-router-dom`. Every route is wrapped in `<Layout>`, which renders `AnnouncementBanner → Navbar → <main> → Footer → WhatsAppButton`.
+**Routing** — `src/App.jsx` defines all routes via `react-router-dom`. Every route is wrapped in `<Layout>`, which renders `Navbar → <main> → Footer → WhatsAppButton`.
 
 **Pages** (`src/pages/`):
 - `Home` — hero + partners + 4 featured products
@@ -26,7 +26,7 @@ This is the marketing website for **Inferex Pvt Ltd**, a digital transformation 
 - `About` — company, vision, team and partners
 - `Contact` — contact details and Calendly booking
 
-**Product data** — all products are in `src/data/products.js`. Each entry has `name`, `category`, `problem`, `description`, and an optional `url` (without one, the card links to a WhatsApp enquiry). Home features the first 4 entries. Partner names are in `src/data/partners.js`.
+**Product data** — all products are in `src/data/products.js`. Each entry has `name`, `category`, `problem`, `description`, and an optional `url` (without one, the card links to a WhatsApp enquiry). Home features the first 4 entries. Partner names and logos are in `src/data/partners.js`.
 
 **SEO** — the `SEO` component (`src/components/SEO.jsx`) wraps `react-helmet-async`'s `<Helmet>`. Every page renders `<SEO title="..." description="..." canonical="/path" />` for meta tags and Open Graph. The base site URL is hardcoded as `https://kartavyatech.com` inside `SEO.jsx`.
 

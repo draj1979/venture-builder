@@ -1,5 +1,7 @@
+import { FaLinkedin } from 'react-icons/fa';
 import SEO from '../components/SEO';
 import PartnerStrip from '../components/PartnerStrip';
+import './About.css';
 
 const About = () => {
     return (
@@ -31,6 +33,27 @@ const About = () => {
                 <p style={{ color: 'var(--text-secondary)', marginBottom: '3rem', fontSize: '1.1rem' }}>
                     Every small business in India should be able to put AI to work, whatever its size or technical know-how.
                 </p>
+
+                <h2 style={{ fontSize: 'clamp(1.75rem, 5vw, 2rem)', marginBottom: '1.5rem' }}>Our Founder</h2>
+                <div className="founder-card">
+                    <div className="founder-initials" aria-hidden="true">DT</div>
+                    <div>
+                        <h3 className="founder-name">Dharam Tiwari</h3>
+                        <p className="founder-role">Founder · AI Architect</p>
+                        <p className="founder-bio">
+                            Dharam is an AI architect based in Bengaluru, previously with Adani, Huawei, HP and Nokia, and an alumnus of Mumbai University.
+                        </p>
+                        <a
+                            href="https://www.linkedin.com/in/dharamtiwari/"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="founder-link"
+                        >
+                            <FaLinkedin aria-hidden="true" />
+                            Connect on LinkedIn
+                        </a>
+                    </div>
+                </div>
 
                 <h2 style={{ fontSize: 'clamp(1.75rem, 5vw, 2rem)', marginBottom: '1.5rem' }}>The Team</h2>
                 <p style={{ color: 'var(--text-secondary)', marginBottom: '3rem', fontSize: '1.1rem' }}>
