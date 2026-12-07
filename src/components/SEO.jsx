@@ -6,7 +6,7 @@ const SEO = ({ title, description, canonical, ogType, ogImage, twitterHandle }) 
     const fullTitle = title ? `${title} | ${siteName}` : siteName;
     const siteUrl = 'https://kartavyatech.com';
     const pageUrl = new URL(canonical || '/', siteUrl).href;
-    const shareImage = new URL(ogImage || '/logo.png', siteUrl).href;
+    const shareImage = new URL(ogImage || '/og-hero-card.png', siteUrl).href;
 
     return (
         <Helmet>
@@ -24,10 +24,10 @@ const SEO = ({ title, description, canonical, ogType, ogImage, twitterHandle }) 
             <meta property="og:description" content={description} />
             <meta property="og:url" content={pageUrl} />
             <meta property="og:image" content={shareImage} />
-            <meta property="og:image:width" content="500" />
-            <meta property="og:image:height" content="500" />
+            <meta property="og:image:width" content="1200" />
+            <meta property="og:image:height" content="630" />
             <meta property="og:image:type" content="image/png" />
-            <meta property="og:image:alt" content="Kartavya Technology logo" />
+            <meta property="og:image:alt" content="AI agent connected to CRM, ERP, APIs, employees, databases and a knowledge base" />
 
             {/* Twitter */}
             <meta name="twitter:card" content="summary_large_image" />
@@ -35,7 +35,7 @@ const SEO = ({ title, description, canonical, ogType, ogImage, twitterHandle }) 
             <meta name="twitter:title" content={fullTitle} />
             <meta name="twitter:description" content={description} />
             <meta name="twitter:image" content={shareImage} />
-            <meta name="twitter:image:alt" content="Kartavya Technology logo" />
+            <meta name="twitter:image:alt" content="AI agent connected to CRM, ERP, APIs, employees, databases and a knowledge base" />
             {twitterHandle && <meta name="twitter:site" content={twitterHandle} />}
         </Helmet>
     );
