@@ -38,11 +38,11 @@ const Navbar = () => {
                 <Link to="/" className="logo">
                     <img
                         src="/logo.png"
-                        alt="Inferex Logo"
+                        alt="Kartavya Technology Logo"
                         className="logo-rotate"
                         style={{ width: '40px', height: '40px', objectFit: 'contain' }}
                     />
-                    Inferex
+                    Kartavya Technology
                 </Link>
 
                 <button

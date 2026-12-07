@@ -15,7 +15,7 @@ const Home = () => {
         <div className="container">
             <SEO
                 title="AI Digital Transformation for Small Businesses"
-                description="Inferex is a digital transformation company that helps small businesses in India adopt AI with minimal effort."
+                description="Kartavya Technology is a digital transformation company that helps small businesses in India adopt AI with minimal effort."
                 canonical="/"
             />
             <section className="hero-wrapper bg-grid">
@@ -25,7 +25,7 @@ const Home = () => {
                         AI for India's Small Businesses, <span style={{ color: 'var(--accent-primary)' }}>Without the Effort</span>.
                     </h1>
                     <p className="hero-subline">
-                        Inferex is a digital transformation company. We help small businesses answer customers,
+                        Kartavya Technology is a digital transformation company. We help small businesses answer customers,
                         win sales, build their brand and stay compliant with ready-to-use AI products.
                     </p>
                     <div className="hero-cta-group">

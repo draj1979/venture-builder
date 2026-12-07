@@ -21,7 +21,7 @@ const Contact = () => {
         <main className="contact-page">
             <SEO
                 title="Contact Us"
-                description="Talk to Inferex about adopting AI in your business."
+                description="Talk to Kartavya Technology about adopting AI in your business."
                 canonical="/contact"
             />
             <section className="contact-hero section-padding">
@@ -50,7 +50,7 @@ const Contact = () => {
                                 <h3>Chat on WhatsApp</h3>
                                 <p>Message our assistant for a quick answer about our products and how to get started.</p>
                                 <a
-                                    href={whatsappLink('Hi Inferex — I came from your contact page and have a question.')}
+                                    href={whatsappLink('Hi Kartavya Technology — I came from your contact page and have a question.')}
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="info-link whatsapp-link"

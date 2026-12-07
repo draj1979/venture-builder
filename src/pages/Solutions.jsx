@@ -7,7 +7,7 @@ const Solutions = () => {
         <div className="container section-padding">
             <SEO
                 title="AI Solutions"
-                description="AI products from Inferex for sales, customer support, social media, DPDP compliance, housing societies, schools, investing and health."
+                description="AI products from Kartavya Technology for sales, customer support, social media, DPDP compliance, housing societies, schools, investing and health."
                 canonical="/solutions"
             />
             <div style={{ maxWidth: '600px', marginBottom: '4rem' }}>

@@ -3,7 +3,7 @@ import './ProductCard.css';
 
 // eslint-disable-next-line react/prop-types
 const ProductCard = ({ name, category, problem, description, url }) => {
-    const href = url || whatsappLink(`Hi Inferex — I'd like to know more about ${name}.`);
+    const href = url || whatsappLink(`Hi Kartavya Technology — I'd like to know more about ${name}.`);
 
     return (
         <a

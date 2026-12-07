@@ -30,7 +30,7 @@ const HowItWorks = () => {
         <div className="container section-padding">
             <SEO
                 title="How It Works"
-                description="How Inferex helps small businesses in India adopt AI with minimal effort, from the first conversation to going live."
+                description="How Kartavya Technology helps small businesses in India adopt AI with minimal effort, from the first conversation to going live."
                 canonical="/how-it-works"
             />
             <div className="steps-header">

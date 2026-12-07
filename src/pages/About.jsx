@@ -1,6 +1,7 @@
 import { FaLinkedin } from 'react-icons/fa';
 import SEO from '../components/SEO';
 import PartnerStrip from '../components/PartnerStrip';
+import founderPhoto from '../assets/dharam4-small.png';
 import './About.css';
 
 const About = () => {
@@ -8,7 +9,7 @@ const About = () => {
         <div className="container section-padding">
             <SEO
                 title="About Us"
-                description="Inferex Pvt Ltd is a digital transformation company helping small businesses in India adopt AI with minimal effort."
+                description="Kartavya Technology, the trade name of Infrex Pvt Ltd, is a digital transformation company helping small businesses in India adopt AI with minimal effort."
                 canonical="/about"
             />
             <div style={{ maxWidth: '800px', margin: '0 auto' }}>
@@ -16,14 +17,14 @@ const About = () => {
                     fontSize: 'clamp(2.5rem, 8vw, 3.5rem)',
                     marginBottom: '2rem',
                     letterSpacing: '-1px'
-                }}>About Inferex</h1>
+                }}>About Kartavya Technology</h1>
                 <p style={{
                     fontSize: 'clamp(1.125rem, 3vw, 1.25rem)',
                     color: 'var(--text-secondary)',
                     lineHeight: '1.6',
                     marginBottom: '1.5rem'
                 }}>
-                    Inferex Pvt Ltd is a digital transformation company. We help small businesses in India adopt AI technology with minimal effort.
+                    Kartavya Technology is the trade name of Infrex Pvt Ltd. We help small businesses in India adopt AI technology with minimal effort.
                 </p>
                 <p style={{ color: 'var(--text-secondary)', marginBottom: '4rem', fontSize: '1.1rem' }}>
                     Most small businesses do not have an engineering team or months to spare. So we build AI products that are ready to use, in the channels their customers already know, such as phone calls and WhatsApp.
@@ -36,7 +37,7 @@ const About = () => {
 
                 <h2 style={{ fontSize: 'clamp(1.75rem, 5vw, 2rem)', marginBottom: '1.5rem' }}>Our Founder</h2>
                 <div className="founder-card">
-                    <div className="founder-initials" aria-hidden="true">DT</div>
+                    <img className="founder-photo" src={founderPhoto} alt="Dharam Tiwari" />
                     <div>
                         <h3 className="founder-name">Dharam Tiwari</h3>
                         <p className="founder-role">Founder · AI Architect</p>

@@ -15,7 +15,7 @@ No test suite is configured.
 
 ## Architecture
 
-This is the marketing website for **Inferex Pvt Ltd**, a digital transformation company that helps small businesses in India adopt AI. It is a React 19 SPA built with Vite, deployed on Vercel.
+This is the marketing website for **Kartavya Technology**, the trade name of **Infrex Pvt Ltd**, a digital transformation company that helps small businesses in India adopt AI. It is a React 19 SPA built with Vite, deployed on Vercel.
 
 **Routing** — `src/App.jsx` defines all routes via `react-router-dom`. Every route is wrapped in `<Layout>`, which renders `Navbar → <main> → Footer → WhatsAppButton`.
 
