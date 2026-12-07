@@ -33,7 +33,7 @@ const Navbar = () => {
     };
 
     return (
-        <header className="header">
+        <header className={`header ${isMenuOpen ? 'menu-open' : ''}`}>
             <div className="container nav-container">
                 <Link to="/" className="logo">
                     <img
