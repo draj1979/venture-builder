@@ -22,11 +22,10 @@ const Home = () => {
                 <FadeIn className="hero-copy">
                     <p className="eyebrow">Digital Transformation with AI</p>
                     <h1 className="hero-headline">
-                        Bringing the power of AI to every business
+                        Your Next Employee Doesn't Need a Salary.
                     </h1>
                     <p className="hero-subline">
-                        Kartavya Technology is a digital transformation company. We help small businesses answer customers,
-                        win sales, build their brand and stay compliant with ready-to-use AI products.
+                        Meet your AI sales and customer support team. Always available, always responding, always working.
                     </p>
                     <div className="hero-cta-group">
                         <Link to="/solutions" className="btn btn-primary">Explore Solutions</Link>
