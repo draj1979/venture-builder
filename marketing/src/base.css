@@ -1,0 +1,24 @@
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;background:#0a0a0a;color:#f8fafc;font-family:'Inter',-apple-system,'Helvetica Neue',Arial,sans-serif;position:relative;overflow:hidden}
+body::before{content:"";position:absolute;width:900px;height:900px;border-radius:50%;background:radial-gradient(circle,rgba(59,130,246,.35),transparent 65%);top:-300px;right:-300px}
+body::after{content:"";position:absolute;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(37,99,235,.25),transparent 65%);bottom:-250px;left:-250px}
+.wrap{position:relative;z-index:1;height:100%;padding:80px 80px 70px;display:flex;flex-direction:column}
+.brand{display:flex;align-items:center;gap:18px;font-size:34px;font-weight:700;letter-spacing:.3px}
+.brand img{height:56px;width:auto}
+.tag{display:inline-block;align-self:flex-start;margin-top:56px;padding:12px 26px;border:2px solid #3b82f6;border-radius:50px;color:#60a5fa;font-size:26px;font-weight:600}
+h1{font-size:92px;line-height:1.05;font-weight:800;margin-top:34px;letter-spacing:-2px}
+h1 em{font-style:normal;color:#60a5fa}
+.sub{font-size:34px;line-height:1.4;color:#94a3b8;margin-top:30px}
+.sub b{color:#f8fafc}
+.cards{display:flex;flex-direction:column;gap:22px;margin-top:44px}
+.card{background:#111827;border:1px solid #1f2937;border-radius:22px;padding:28px 32px;display:flex;align-items:center;gap:26px}
+.card .ic{font-size:56px}
+.card h3{font-size:38px;font-weight:700}
+.card p{font-size:26px;color:#94a3b8;margin-top:4px}
+.card h3 span{color:#60a5fa;font-size:24px;font-weight:600;margin-left:10px}
+.grow{flex:1}
+.cta{background:linear-gradient(135deg,#2563eb,#3b82f6);border-radius:26px;padding:34px 40px;display:flex;justify-content:space-between;align-items:center}
+.cta .l{font-size:34px;font-weight:700;line-height:1.25}
+.cta .l small{display:block;font-size:26px;font-weight:500;opacity:.9;margin-top:6px}
+.cta .r{font-size:34px;font-weight:800;background:#fff;color:#2563eb;padding:18px 30px;border-radius:16px;white-space:nowrap}
+.foot{margin-top:26px;text-align:center;font-size:26px;color:#64748b}

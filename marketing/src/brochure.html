@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Kartavya Technology | E-brochure: Boliye and SmartLeads</title>
+<style>
+@page{size:210mm 297mm;margin:0}
+*{margin:0;padding:0;box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+:root{--bg:#0a0a0a;--text:#f8fafc;--muted:#94a3b8;--faint:#64748b;--card:#111827;--border:#1f2937;--accent:#60a5fa;--accent-s:#3b82f6;--dim:#2563eb;--wa:#34d399}
+body{background:#0a0a0a;color:var(--text);font-family:'Inter',-apple-system,'Helvetica Neue',Arial,sans-serif;font-size:11pt;line-height:1.45}
+a{color:inherit;text-decoration:none}
+.page{position:relative;width:210mm;height:297mm;overflow:hidden;page-break-after:always;break-after:page;background:var(--bg);padding:16mm 16mm 14mm;display:flex;flex-direction:column}
+.page:last-child{page-break-after:auto;break-after:auto}
+.page::before{content:"";position:absolute;width:150mm;height:150mm;border-radius:50%;background:radial-gradient(circle,rgba(59,130,246,.30),transparent 65%);top:-55mm;right:-55mm}
+.page::after{content:"";position:absolute;width:120mm;height:120mm;border-radius:50%;background:radial-gradient(circle,rgba(37,99,235,.22),transparent 65%);bottom:-45mm;left:-45mm}
+.page>*{position:relative;z-index:1}
+.top{display:flex;align-items:center;justify-content:space-between;margin-bottom:9mm}
+.brand{display:flex;align-items:center;gap:3.2mm;font-weight:700;font-size:13pt}
+.brand img{height:9mm;width:auto}
+.pn{font-size:8.5pt;color:var(--faint);letter-spacing:.4px}
+.tag{display:inline-block;padding:1.6mm 4.5mm;border:.5mm solid var(--accent-s);border-radius:10mm;color:var(--accent);font-size:9.5pt;font-weight:600}
+h1{font-size:40pt;line-height:1.04;font-weight:800;letter-spacing:-1.2px}
+h1 em,h2 em{font-style:normal;color:var(--accent)}
+h2{font-size:25pt;line-height:1.1;font-weight:800;letter-spacing:-.6px}
+h3{font-size:12.5pt;font-weight:700}
+.lead{font-size:13pt;color:var(--muted);line-height:1.5}
+.lead b{color:var(--text)}
+.muted{color:var(--muted)}
+.small{font-size:9pt}
+.grow{flex:1}
+.card{background:var(--card);border:.3mm solid var(--border);border-radius:4mm;padding:4.5mm 5mm}
+.card p{color:var(--muted);font-size:10pt;margin-top:1mm}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:4mm}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4mm}
+.kicker{font-size:8.5pt;letter-spacing:1.4px;text-transform:uppercase;color:var(--accent);font-weight:700;margin-bottom:2mm}
+.section{margin-top:7mm}
+.cta{background:linear-gradient(135deg,#2563eb,#3b82f6);border-radius:5mm;padding:6mm 7mm;display:flex;justify-content:space-between;align-items:center;gap:6mm}
+.cta .l{font-size:15pt;font-weight:700;line-height:1.25}
+.cta .l small{display:block;font-size:10pt;font-weight:500;opacity:.92;margin-top:1.2mm}
+.cta .r{background:#fff;color:#2563eb;font-weight:800;font-size:12.5pt;padding:3.5mm 5.5mm;border-radius:3.5mm;white-space:nowrap}
+.foot{margin-top:5mm;text-align:center;font-size:8.5pt;color:var(--faint)}
+/* cover */
+.cover{justify-content:flex-start}
+.cover h1{font-size:50pt;margin-top:8mm}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:5mm;margin-top:11mm}
+.prod{background:var(--card);border:.3mm solid var(--border);border-radius:5mm;padding:6mm}
+.prod .cat{color:var(--accent);font-size:9pt;font-weight:700;letter-spacing:1.2px;text-transform:uppercase}
+.prod h3{font-size:22pt;margin-top:1.5mm;letter-spacing:-.5px}
+.prod p{color:var(--muted);font-size:10.5pt;margin-top:2mm}
+.prod .url{margin-top:4mm;color:var(--accent);font-weight:600;font-size:10pt}
+.pills{display:flex;flex-wrap:wrap;gap:2.4mm;margin-top:6mm}
+.pill{border:.3mm solid var(--border);background:var(--card);border-radius:10mm;padding:1.6mm 4mm;font-size:9.5pt;color:var(--muted)}
+.pill b{color:var(--text)}
+/* product pages */
+.chat{background:#0b1220;border:.3mm solid var(--border);border-radius:4mm;padding:4mm 4.5mm}
+.chat .hd{font-size:8.5pt;color:var(--faint);margin-bottom:2.5mm}
+.b{max-width:88%;padding:2.4mm 3.4mm;border-radius:3mm;font-size:9.5pt;margin-bottom:2mm}
+.b.u{background:#1f2937;color:var(--text)}
+.b.a{background:#1d4ed8;color:#fff;margin-left:auto}
+.b.w{background:#064e3b;color:#ecfdf5;margin-left:auto}
+.feat{display:grid;grid-template-columns:1fr 1fr;gap:3.4mm}
+.feat .card{padding:3.6mm 4.2mm}
+.feat h3{font-size:10.8pt}
+.feat p{font-size:9.3pt;margin-top:.8mm}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:3.6mm}
+.step .n{font-size:20pt;font-weight:800;color:#1e3a8a}
+.step h3{font-size:10.8pt;margin-top:.5mm}
+.step p{font-size:9.3pt;color:var(--muted);margin-top:1mm}
+.plans{display:grid;grid-template-columns:1fr 1fr 1fr;gap:3.6mm}
+.plan{background:var(--card);border:.3mm solid var(--border);border-radius:4mm;padding:4mm 4.4mm}
+.plan.pop{border-color:var(--accent-s)}
+.plan .nm{font-size:9pt;color:var(--accent);font-weight:700;letter-spacing:1px;text-transform:uppercase}
+.plan .pr{font-size:18pt;font-weight:800;margin-top:1mm}
+.plan .pr small{font-size:9pt;font-weight:500;color:var(--muted)}
+.plan ul{list-style:none;margin-top:2mm}
+.plan li{font-size:9pt;color:var(--muted);padding-left:4mm;position:relative;margin-top:.9mm}
+.plan li::before{content:"✓";position:absolute;left:0;color:var(--accent)}
+.plan ul.g li::before{color:var(--wa)}
+.note{font-size:8.3pt;color:var(--faint);margin-top:2.4mm}
+.wa h2 em,.wa .kicker,.wa .prodcat{color:var(--wa)}
+.wa .tag{border-color:#10b981;color:var(--wa)}
+.wa .plan .nm,.wa .plan li::before,.wa .step .n{color:var(--wa)}
+.wa .step .n{color:#065f46}
+.wa .plan.pop{border-color:#10b981}
+.wa .cta{background:linear-gradient(135deg,#059669,#10b981)}
+.wa .cta .r{color:#047857}
+.wa::before{background:radial-gradient(circle,rgba(16,185,129,.26),transparent 65%)}
+.wa::after{background:radial-gradient(circle,rgba(5,150,105,.2),transparent 65%)}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:4mm}
+.contact .card h3{font-size:10pt;color:var(--accent);letter-spacing:1px;text-transform:uppercase}
+.contact .card p{color:var(--text);font-size:10.5pt;margin-top:1.2mm}
+</style></head><body>
+
+<!-- 1. COVER -->
+<section class="page cover">
+  <div class="top"><div class="brand"><img src="logo.png" alt=""> Kartavya Technology</div><div class="pn">E-brochure</div></div>
+  <span class="tag">AI for small business</span>
+  <h1>Two AI agents.<br><em>Every customer answered.</em></h1>
+  <p class="lead" style="margin-top:6mm">Kartavya Technology builds ready-to-use AI products for small businesses in India. <b>Boliye</b> answers your phone calls. <b>SmartLeads</b> answers your WhatsApp. Both reply from your own documents, and you do not need a tech team to start.</p>
+  <div class="duo">
+    <div class="prod"><div class="cat">Voice AI</div><h3>Boliye</h3><p>AI voice agents that pick up phone and web calls, answer from your own documents and FAQs, and leave you a transcript of every conversation.</p><div class="url">boliye.world</div></div>
+    <div class="prod"><div class="cat" style="color:var(--wa)">WhatsApp AI</div><h3>SmartLeads</h3><p>AI agents that handle sales and support questions on your own WhatsApp Business number, even after hours.</p><div class="url" style="color:var(--wa)">smartleads.in</div></div>
+  </div>
+  <div class="pills">
+    <span class="pill"><b>Set up in minutes</b>, in your browser</span>
+    <span class="pill"><b>Your documents</b> are the source of answers</span>
+    <span class="pill"><b>Indian languages</b></span>
+    <span class="pill"><b>Each business kept separate</b></span>
+  </div>
+  <div class="grow"></div>
+  <div class="cta"><div class="l">Which one fits your business?<small>Talk to us. We will help you choose and set it up.</small></div><div class="r">+91-9620594287</div></div>
+  <div class="foot">kartavyatech.com · hello@kartavyatech.com</div>
+</section>
+
+<!-- 2. BOLIYE -->
+<section class="page">
+  <div class="top"><div class="brand"><img src="logo.png" alt=""> Kartavya Technology</div><div class="pn">Boliye · 2 of 6</div></div>
+  <span class="tag">Voice AI</span>
+  <h2 style="margin-top:4mm"><em>Boliye:</em> never miss a customer call.</h2>
+  <p class="lead" style="margin-top:3mm">Customers still pick up the phone. Your team cannot always. Boliye gives your business AI voice agents that answer calls in your customers' language, from your own information.</p>
+  <div class="section grid2">
+    <div class="chat">
+      <div class="hd">Illustrative conversation · not real data</div>
+      <div class="b a">Namaste! Welcome to Sharma Dental. How can I help you today?</div>
+      <div class="b u">What time do you open on Saturdays?</div>
+      <div class="b a">We are open from 9 am to 2 pm on Saturdays. Would you like me to note down an appointment request?</div>
+    </div>
+    <div>
+      <div class="kicker">The problem</div>
+      <div class="card" style="margin-bottom:3mm"><h3>Calls arrive when your team cannot answer</h3><p>Evenings, weekends and busy hours leave customers on hold or on voicemail.</p></div>
+      <div class="card"><h3>The same questions, all day</h3><p>Opening hours, prices, policies and addresses take up your team's day.</p></div>
+    </div>
+  </div>
+  <div class="section"><div class="kicker">What you get</div>
+    <div class="feat">
+      <div class="card"><h3>Phone and web calls</h3><p>Agents answer inbound calls on the numbers you assign, can place outbound calls, and can be tried in your browser.</p></div>
+      <div class="card"><h3>Answers from your knowledge</h3><p>Upload PDFs, text and notes. Group them into knowledge bases and choose which agents use which.</p></div>
+      <div class="card"><h3>Indian languages</h3><p>Understands 22 Indian languages and English. Replies are spoken in 11 languages; Hindi, English, Marathi and Tamil have been tested.</p></div>
+      <div class="card"><h3>Transcripts, agents and roles</h3><p>Every call is saved as text, ready to filter and export. Run several agents, each with its own persona, and give your team the right access.</p></div>
+    </div>
+  </div>
+  <div class="grow"></div>
+  <div class="cta"><div class="l">Try Boliye with your own business.<small>Sign up and have a live agent in minutes.</small></div><div class="r">boliye.world</div></div>
+</section>
+
+<!-- 3. SMARTLEADS -->
+<section class="page wa">
+  <div class="top"><div class="brand"><img src="logo.png" alt=""> Kartavya Technology</div><div class="pn">SmartLeads · 3 of 6</div></div>
+  <span class="tag">WhatsApp AI</span>
+  <h2 style="margin-top:4mm"><em>SmartLeads:</em> answer every customer on WhatsApp, even after hours.</h2>
+  <p class="lead" style="margin-top:3mm">Create an AI agent in about 5 minutes that handles sales and support questions from your own documents, on your own business number. Built on the official WhatsApp Business Platform.</p>
+  <div class="section grid2">
+    <div class="chat">
+      <div class="hd">Illustrative conversation · not real data</div>
+      <div class="b u">Hi! Do you deliver to Indiranagar?</div>
+      <div class="b w">Hello! Yes, we do. Orders above ₹999 ship free and usually arrive in 1–2 days.</div>
+      <div class="b u">And if it doesn't fit, can I send it back?</div>
+      <div class="b w">Of course. You can return or exchange within 7 days of delivery, with the tag still attached.</div>
+    </div>
+    <div>
+      <div class="kicker">The problem</div>
+      <div class="card" style="margin-bottom:3mm"><h3>A slow reply is a lost customer</h3><p>People message several businesses at once, and the one that replies first usually wins the sale.</p></div>
+      <div class="card"><h3>Questions pile up overnight</h3><p>Prices, timings and delivery questions wait until morning, and your people copy and paste all day.</p></div>
+    </div>
+  </div>
+  <div class="section"><div class="kicker">What you get</div>
+    <div class="feat">
+      <div class="card"><h3>Answers from your documents</h3><p>Upload PDF, Word and text files. The agent replies from them, and says so when it does not know.</p></div>
+      <div class="card"><h3>Your own WhatsApp number</h3><p>Customers keep messaging the number they already know. Connect through Meta's official sign-up.</p></div>
+      <div class="card"><h3>Follow-ups and inbox</h3><p>Schedule follow-ups with approved message templates, and read every saved conversation in one inbox.</p></div>
+      <div class="card"><h3>Roles, limits, kept separate</h3><p>Team roles, daily reply limits to keep AI costs predictable, and each business's data kept apart, stored in Mumbai.</p></div>
+    </div>
+  </div>
+  <div class="grow"></div>
+  <div class="cta"><div class="l">Put a WhatsApp agent to work.<small>Get started in about 5 minutes.</small></div><div class="r">smartleads.in</div></div>
+</section>
+
+<!-- 4. PLANS -->
+<section class="page">
+  <div class="top"><div class="brand"><img src="logo.png" alt=""> Kartavya Technology</div><div class="pn">Plans · 4 of 6</div></div>
+  <span class="tag">Simple pricing</span>
+  <h2 style="margin-top:4mm">Choose the number of <em>agents</em> you need.</h2>
+  <p class="lead" style="margin-top:3mm">Both products are priced per month, in Indian rupees. Prices exclude 18% GST.</p>
+
+  <div class="section"><div class="kicker">Boliye · Voice AI</div>
+    <div class="plans">
+      <div class="plan pop"><div class="nm">Starter · 1 agent</div><div class="pr">₹4,999 <small>/ month</small></div><ul><li>One agent, own persona and FAQs</li><li>Knowledge bases and documents</li><li>Phone and web calls</li><li>2,000 voice minutes included</li><li>Transcripts and analytics</li></ul></div>
+      <div class="plan"><div class="nm">Business · 5 agents</div><div class="pr">₹19,999 <small>/ month</small></div><ul><li>Five agents, separate personas</li><li>Multiple phone numbers</li><li>Knowledge bases and team roles</li><li>2,000 voice minutes per agent</li><li>Transcripts and analytics</li></ul></div>
+      <div class="plan"><div class="nm">Custom</div><div class="pr" style="font-size:15pt;margin-top:2mm">Let's talk</div><ul><li>More than five agents</li><li>Custom call volumes</li><li>Guided onboarding</li><li>Custom integrations</li></ul></div>
+    </div>
+    <div class="note">Not satisfied? Full refund within 24 hours of purchase. Call audio is not recorded; conversations are stored as text transcripts.</div>
+  </div>
+
+  <div class="section wa"><div class="kicker" style="color:var(--wa)">SmartLeads · WhatsApp AI</div>
+    <div class="plans">
+      <div class="plan pop" style="border-color:#10b981"><div class="nm" style="color:var(--wa)">Starter · 1 agent</div><div class="pr">₹4,999 <small>/ month</small></div><ul class="g"><li>One agent</li><li>AI charges included for up to 3,000 replies a month</li><li>Team roles and access</li><li>Daily spend limits per business and conversation</li></ul></div>
+      <div class="plan"><div class="nm" style="color:var(--wa)">Business · 5 agents</div><div class="pr">₹19,999 <small>/ month</small></div><ul class="g"><li>Five agents</li><li>Up to 3,000 replies per agent each month</li><li>Team roles and access</li><li>Daily spend limits</li></ul></div>
+      <div class="plan"><div class="nm" style="color:var(--wa)">Scale</div><div class="pr" style="font-size:15pt;margin-top:2mm">Custom</div><ul class="g"><li>Several agents across your business</li><li>Higher reply volumes</li><li>Help with setup and rollout</li></ul></div>
+    </div>
+    <div class="note">WhatsApp conversation fees are charged by Meta to your own WhatsApp Business account. Only registered businesses can subscribe; business KYC is required before sign-up.</div>
+  </div>
+  <div class="grow"></div>
+  <div class="cta"><div class="l">Not sure which plan?<small>Tell us about your business and we will recommend one.</small></div><div class="r">+91-9620594287</div></div>
+</section>
+
+<!-- 5. HOW WE WORK -->
+<section class="page">
+  <div class="top"><div class="brand"><img src="logo.png" alt=""> Kartavya Technology</div><div class="pn">Working with us · 5 of 6</div></div>
+  <span class="tag">Working with us</span>
+  <h2 style="margin-top:4mm">No engineering team? <em>No problem.</em></h2>
+  <p class="lead" style="margin-top:3mm">Most small businesses do not have an engineering team or months to spare. So we build AI products that are ready to use, in the channels your customers already know: phone calls and WhatsApp.</p>
+  <div class="section"><div class="kicker">How it works</div>
+    <div class="grid2" style="gap:3.6mm">
+      <div class="card step"><div class="n">01</div><h3>Tell us your problem</h3><p>Message us on WhatsApp or book a call. Describe what is taking your time or costing you customers, in plain words.</p></div>
+      <div class="card step"><div class="n">02</div><h3>We recommend a solution</h3><p>We match the problem to Boliye, SmartLeads or both, and tell you what we need from you to get started.</p></div>
+      <div class="card step"><div class="n">03</div><h3>We set it up</h3><p>We help you configure the product around your business, so you do not need an in-house tech team.</p></div>
+      <div class="card step"><div class="n">04</div><h3>Go live and improve</h3><p>Start using it with your customers. We help you refine it as you learn what works.</p></div>
+    </div>
+  </div>
+  <div class="section"><div class="kicker">Where it helps</div>
+    <div class="grid2" style="gap:3.6mm">
+      <div class="card"><h3>Clinics and wellness</h3><p>"What are your timings? Where do I park?"</p></div>
+      <div class="card"><h3>Retail and D2C</h3><p>"Do you deliver to my area? Can I exchange this size?"</p></div>
+      <div class="card"><h3>Education and coaching</h3><p>"What are the fees? When does the next batch start?"</p></div>
+      <div class="card"><h3>Real estate</h3><p>"Which units are 2BHK? Is a site visit possible on Sunday?"</p></div>
+    </div>
+    <div class="note">Examples of what an agent can answer when the information is in your documents.</div>
+  </div>
+  <div class="grow"></div>
+</section>
+
+<!-- 6. TRUST + CONTACT -->
+<section class="page">
+  <div class="top"><div class="brand"><img src="logo.png" alt=""> Kartavya Technology</div><div class="pn">Contact · 6 of 6</div></div>
+  <span class="tag">Built to be trusted</span>
+  <h2 style="margin-top:4mm">Clear rules about your <em>data and answers.</em></h2>
+  <div class="section grid3">
+    <div class="card"><h3>No guessing</h3><p>Agents are told to say when they do not know, rather than invent prices, policies or dates.</p></div>
+    <div class="card"><h3>Kept separate</h3><p>Each business's agents, documents and conversations are separate from every other business.</p></div>
+    <div class="card"><h3>You stay in control</h3><p>Role-based access for your team, and you choose how long call transcripts are kept.</p></div>
+  </div>
+  <div class="section"><div class="kicker">Get in touch</div>
+    <div class="contact">
+      <div class="card"><h3>Call us</h3><p><a href="tel:+919620594287">+91-9620594287</a></p></div>
+      <div class="card"><h3>Email</h3><p><a href="mailto:hello@kartavyatech.com">hello@kartavyatech.com</a></p></div>
+      <div class="card"><h3>Office line</h3><p>080-64345206</p></div>
+      <div class="card"><h3>Website</h3><p><a href="https://kartavyatech.com">kartavyatech.com</a></p></div>
+    </div>
+    <div class="note" style="margin-top:3mm">Office: 419, Asset Alcazar, Sarjapur Road, Bengaluru, Karnataka, India.</div>
+  </div>
+  <div class="grow"></div>
+  <div class="cta"><div class="l">Helping Indian small businesses adopt AI.<small>Book a 30-minute call and we will show you both products.</small></div><div class="r">kartavyatech.com</div></div>
+  <div class="foot">Kartavya Technology is the trade name of Inferex Pvt Ltd. Prices are in Indian rupees and exclude 18% GST. Illustrative conversations are not real data.</div>
+</section>
+</body></html>
