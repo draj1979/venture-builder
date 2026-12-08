@@ -22,7 +22,7 @@ const Home = () => {
                 <FadeIn className="hero-copy">
                     <p className="eyebrow">Digital Transformation with AI</p>
                     <h1 className="hero-headline">
-                        AI for India's Small Businesses, <span style={{ color: 'var(--accent-primary)' }}>Without the Effort</span>.
+                        Bringing the power of AI to every business
                     </h1>
                     <p className="hero-subline">
                         Kartavya Technology is a digital transformation company. We help small businesses answer customers,
