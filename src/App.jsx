@@ -9,6 +9,7 @@ import ScrollToTop from './components/ScrollToTop';
 import Contact from './pages/Contact';
 import TermsOfUse from './pages/TermsOfUse';
 import Privacy from './pages/Privacy';
+import DataDeletion from './pages/DataDeletion';
 
 function App() {
   return (
@@ -23,6 +24,7 @@ function App() {
           <Route path="/contact" element={<Contact />} />
           <Route path="/terms-of-use" element={<TermsOfUse />} />
           <Route path="/privacy" element={<Privacy />} />
+          <Route path="/data-deletion" element={<DataDeletion />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </Layout>

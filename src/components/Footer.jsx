@@ -18,6 +18,7 @@ const Footer = () => {
                     <Link to="/contact" className="footer-link">Contact</Link>
                     <Link to="/terms-of-use" className="footer-link">Terms of Use</Link>
                     <Link to="/privacy" className="footer-link">Privacy Policy</Link>
+                    <Link to="/data-deletion" className="footer-link">Data Deletion</Link>
                 </div>
             </div>
         </footer>
