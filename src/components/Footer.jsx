@@ -16,6 +16,7 @@ const Footer = () => {
                     <a href="https://twitter.com/kartavyatech" target="_blank" rel="noopener noreferrer" className="footer-link">Twitter</a>
                     <a href={whatsappLink()} target="_blank" rel="noopener noreferrer" className="footer-link">WhatsApp</a>
                     <Link to="/contact" className="footer-link">Contact</Link>
+                    <Link to="/terms-of-use" className="footer-link">Terms of Use</Link>
                     <Link to="/privacy" className="footer-link">Privacy Policy</Link>
                 </div>
             </div>

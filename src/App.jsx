@@ -7,6 +7,7 @@ import About from './pages/About';
 import ScrollToTop from './components/ScrollToTop';
 
 import Contact from './pages/Contact';
+import TermsOfUse from './pages/TermsOfUse';
 import Privacy from './pages/Privacy';
 
 function App() {
@@ -20,6 +21,7 @@ function App() {
           <Route path="/how-it-works" element={<HowItWorks />} />
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />
+          <Route path="/terms-of-use" element={<TermsOfUse />} />
           <Route path="/privacy" element={<Privacy />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
