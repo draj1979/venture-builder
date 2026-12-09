@@ -1,0 +1,58 @@
+.terms-page {
+    background: var(--bg-primary);
+}
+
+.terms-content {
+    max-width: 860px;
+    color: var(--text-secondary);
+    line-height: 1.75;
+}
+
+.terms-header {
+    margin-bottom: 2.5rem;
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.terms-header h1 {
+    color: var(--text-primary);
+    font-size: clamp(2.25rem, 5vw, 3.5rem);
+    line-height: 1.15;
+    margin: 0 0 0.75rem;
+}
+
+.terms-header p {
+    margin: 0;
+}
+
+.terms-header .terms-eyebrow {
+    color: var(--accent-primary);
+    font-size: 0.875rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.75rem;
+    text-transform: uppercase;
+}
+
+.terms-content section {
+    margin-top: 2rem;
+}
+
+.terms-content h2 {
+    color: var(--text-primary);
+    font-size: 1.35rem;
+    line-height: 1.35;
+    margin-bottom: 0.75rem;
+}
+
+.terms-content p {
+    margin: 0 0 1rem;
+}
+
+.terms-content a {
+    color: var(--accent-primary);
+}
+
+.terms-content address {
+    font-style: normal;
+}
