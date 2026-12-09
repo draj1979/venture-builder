@@ -9,7 +9,7 @@ const About = () => {
         <div className="container section-padding">
             <SEO
                 title="About Us"
-                description="Kartavya Technology, the trade name of Infrex Pvt Ltd, is a digital transformation company helping small businesses in India adopt AI with minimal effort."
+                description="Kartavya Technology, the trade name of Inferex Pvt Ltd, is a digital transformation company helping small businesses in India adopt AI with minimal effort."
                 canonical="/about"
             />
             <div style={{ maxWidth: '800px', margin: '0 auto' }}>
@@ -24,7 +24,7 @@ const About = () => {
                     lineHeight: '1.6',
                     marginBottom: '1.5rem'
                 }}>
-                    Kartavya Technology is the trade name of Infrex Pvt Ltd. We help small businesses in India adopt AI technology with minimal effort.
+                    Kartavya Technology is the trade name of Inferex Pvt Ltd. We help small businesses in India adopt AI technology with minimal effort.
                 </p>
                 <p style={{ color: 'var(--text-secondary)', marginBottom: '4rem', fontSize: '1.1rem' }}>
                     Most small businesses do not have an engineering team or months to spare. So we build AI products that are ready to use, in the channels their customers already know, such as phone calls and WhatsApp.

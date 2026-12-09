@@ -9,7 +9,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url'
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const dist = join(root, 'dist')
-const ROUTES = ['/', '/solutions', '/how-it-works', '/about', '/contact'] // keep in step with src/App.jsx
+const ROUTES = ['/', '/solutions', '/how-it-works', '/about', '/contact', '/privacy'] // keep in step with src/App.jsx
 
 const { render } = await import(pathToFileURL(join(root, 'dist-ssr', 'entry-server.js')))
 const template = await readFile(join(dist, 'index.html'), 'utf8')
