@@ -54,12 +54,17 @@ const TermsOfUse = () => (
             </section>
 
             <section>
-                <h2>8. Changes to these terms</h2>
+                <h2>8. Cancellation policy</h2>
+                <p>You may cancel any product you have purchased at any time. A refund will be granted when you cancel.</p>
+            </section>
+
+            <section>
+                <h2>9. Changes to these terms</h2>
                 <p>We may revise these terms from time to time by posting an updated version on this page and changing the “Last updated” date. Your continued use of the Website after an update means you accept the revised terms.</p>
             </section>
 
             <section>
-                <h2>9. Governing law and contact</h2>
+                <h2>10. Governing law and contact</h2>
                 <p>These terms are governed by the laws of India. Subject to any mandatory rights or jurisdiction provided by applicable law, courts in Bengaluru, Karnataka will have jurisdiction over disputes relating to these terms or the Website.</p>
                 <p>Questions about these terms? Contact us at <a href="mailto:hello@kartavyatech.com">hello@kartavyatech.com</a>.</p>
                 <address>Inferex Pvt Ltd<br />419, Asset Alcazar, Sarjapur Road<br />Bengaluru, Karnataka, India</address>
