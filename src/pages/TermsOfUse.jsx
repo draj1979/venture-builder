@@ -12,7 +12,7 @@ const TermsOfUse = () => (
             <header className="terms-header">
                 <p className="terms-eyebrow">Legal</p>
                 <h1>Terms of Use</h1>
-                <p>Last updated: December 9, 2026</p>
+                <p>Last updated: December 11, 2026</p>
             </header>
 
             <p>These Terms of Use apply to your access to and use of kartavyatech.com (the “Website”), operated by Kartavya Technology, the trade name of Inferex Pvt Ltd (“Kartavya”, “we”, “us” or “our”). By using the Website, you agree to these terms. If you do not agree, please do not use the Website.</p>
@@ -49,12 +49,17 @@ const TermsOfUse = () => (
             </section>
 
             <section>
-                <h2>7. Changes to these terms</h2>
+                <h2>7. Refund policy</h2>
+                <p>Any business may claim a refund within one week of purchase by writing to <a href="mailto:dharam@kartavyatech.com">dharam@kartavyatech.com</a>.</p>
+            </section>
+
+            <section>
+                <h2>8. Changes to these terms</h2>
                 <p>We may revise these terms from time to time by posting an updated version on this page and changing the “Last updated” date. Your continued use of the Website after an update means you accept the revised terms.</p>
             </section>
 
             <section>
-                <h2>8. Governing law and contact</h2>
+                <h2>9. Governing law and contact</h2>
                 <p>These terms are governed by the laws of India. Subject to any mandatory rights or jurisdiction provided by applicable law, courts in Bengaluru, Karnataka will have jurisdiction over disputes relating to these terms or the Website.</p>
                 <p>Questions about these terms? Contact us at <a href="mailto:hello@kartavyatech.com">hello@kartavyatech.com</a>.</p>
                 <address>Inferex Pvt Ltd<br />419, Asset Alcazar, Sarjapur Road<br />Bengaluru, Karnataka, India</address>
