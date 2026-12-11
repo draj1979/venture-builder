@@ -16,9 +16,9 @@ export const products = [
   },
   {
     name: "StaffStream",
-    category: "Social Media",
-    problem: "Business owners rarely have the time to post consistently and build a brand online.",
-    description: "A social media management platform that builds the social media brand of Indian businesses.",
+    category: "Instagram AI",
+    problem: "Posting regularly on Instagram takes time and design skills that most business owners do not have.",
+    description: "An AI agent that writes your Instagram posts and designs ads with your logo, colours and contact details, then publishes only after you approve.",
     url: "https://staffstream.in/",
   },
   {
