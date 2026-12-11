@@ -28,7 +28,7 @@ This is the marketing website for **Kartavya Technology**, the trade name of **I
 
 **Product data** — all products are in `src/data/products.js`. Each entry has `name`, `category`, `problem`, `description`, and an optional `url` (without one, the card links to a WhatsApp enquiry). Home features the first 4 entries. Partner names and logos are in `src/data/partners.js`.
 
-**SEO** — the `SEO` component (`src/components/SEO.jsx`) wraps `react-helmet-async`'s `<Helmet>`. Every page renders `<SEO title="..." description="..." canonical="/path" />` for meta tags and Open Graph. The base site URL is hardcoded as `https://kartavyatech.com` inside `SEO.jsx`.
+**SEO** — the `SEO` component (`src/components/SEO.jsx`) wraps `react-helmet-async`'s `<Helmet>`. Every page renders `<SEO title="..." description="..." canonical="/path" />` for meta tags and Open Graph. The base site URL is hardcoded as `https://www.kartavyatech.com` inside `SEO.jsx`.
 
 **Styling** — plain CSS files colocated with each component/page (e.g. `Navbar.css` alongside `Navbar.jsx`). Global styles and CSS variables (colors, spacing) live in `src/index.css`. No CSS framework or preprocessor is used.
 

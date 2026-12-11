@@ -26,6 +26,7 @@ export const products = [
     category: "Compliance",
     problem: "India's Digital Personal Data Protection (DPDP) Act is hard for a small business to work through alone.",
     description: "A platform where small businesses can get their DPDP compliance done within a day.",
+    url: "https://dpdp.kartavyatech.com",
   },
   {
     name: "AI Secretary",

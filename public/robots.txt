@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 
 # Sitemaps
-Sitemap: https://kartavyatech.com/sitemap.xml
+Sitemap: https://www.kartavyatech.com/sitemap.xml

@@ -4,9 +4,9 @@ import { Helmet } from 'react-helmet-async';
 const SEO = ({ title, description, canonical, ogType, ogImage, twitterHandle }) => {
     const siteName = 'Kartavya Technology';
     const fullTitle = title ? `${title} | ${siteName}` : siteName;
-    const siteUrl = 'https://kartavyatech.com';
+    const siteUrl = 'https://www.kartavyatech.com';
     const pageUrl = new URL(canonical || '/', siteUrl).href;
-    const shareImage = new URL(ogImage || '/og-hero-card.png', siteUrl).href;
+    const shareImage = new URL(ogImage || '/og-card.jpg', siteUrl).href;
 
     return (
         <Helmet>
@@ -26,7 +26,7 @@ const SEO = ({ title, description, canonical, ogType, ogImage, twitterHandle }) 
             <meta property="og:image" content={shareImage} />
             <meta property="og:image:width" content="1200" />
             <meta property="og:image:height" content="630" />
-            <meta property="og:image:type" content="image/png" />
+            <meta property="og:image:type" content="image/jpeg" />
             <meta property="og:image:alt" content="AI agent connected to CRM, ERP, APIs, employees, databases and a knowledge base" />
 
             {/* Twitter */}
