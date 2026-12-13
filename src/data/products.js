@@ -22,6 +22,13 @@ export const products = [
     url: "https://staffstream.in/",
   },
   {
+    name: "BuzzPilot",
+    category: "Instagram AI",
+    problem: "Posting regularly on Instagram takes time and design skills that most business owners do not have.",
+    description: "An AI agent that writes your Instagram posts and designs ads with your logo, colours and contact details, then publishes only after you approve.",
+    url: "https://social.kartavyatech.com",
+  },
+  {
     name: "DPDP Compliance",
     category: "Compliance",
     problem: "India's Digital Personal Data Protection (DPDP) Act is hard for a small business to work through alone.",
