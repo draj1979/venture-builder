@@ -16,17 +16,10 @@ export const products = [
   },
   {
     name: "StaffStream",
-    category: "Instagram AI",
-    problem: "Posting regularly on Instagram takes time and design skills that most business owners do not have.",
-    description: "An AI agent that writes your Instagram posts and designs ads with your logo, colours and contact details, then publishes only after you approve.",
-    url: "https://staffstream.in/",
-  },
-  {
-    name: "BuzzPilot",
-    category: "Instagram AI",
-    problem: "Posting regularly on Instagram takes time and design skills that most business owners do not have.",
-    description: "An AI agent that writes your Instagram posts and designs ads with your logo, colours and contact details, then publishes only after you approve.",
-    url: "https://social.kartavyatech.com",
+    category: "AI OS for Businesses",
+    problem: "Many small businesses in India struggle to manage complex legacy systems such as ERP, CRM and Tally.",
+    description: "A lightweight, AI-native platform built for small businesses: easy to adopt and tailored to their needs.",
+    url: "https://staffstream.in",
   },
   {
     name: "DPDP Compliance",
