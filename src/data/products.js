@@ -35,31 +35,4 @@ export const products = [
     description: "A platform where small businesses can get their DPDP compliance done within a day.",
     url: "https://dpdp.kartavyatech.com",
   },
-  {
-    name: "AI Secretary",
-    category: "Housing Societies",
-    problem: "Managing committees spend hours answering the same questions from residents.",
-    description: "An AI assistant for housing societies that handles all communication with residents over WhatsApp.",
-  },
-  {
-    name: "Classense",
-    category: "Education",
-    problem: "Students often leave class with doubts and no one to ask until the next day.",
-    description: "A platform for schools where students learn from an AI avatar of their own teacher and get their questions resolved instantly.",
-    url: "https://www.classense.in",
-  },
-  {
-    name: "AlphaGem",
-    category: "Investing",
-    problem: "Retail investors can miss warning signs in the stocks they already own.",
-    description: "Scans your portfolio, flags stocks that need investigation, runs deep research where required and gives a final recommendation.",
-    url: "https://www.alphagem.in",
-  },
-  {
-    name: "VitalIQ",
-    category: "Health",
-    problem: "It is hard to stay motivated when the results of today's habits are years away.",
-    description: "A health motivation app that shows your future self based on your current diet and exercise routine.",
-    url: "https://www.vitaliq.in",
-  },
 ];
