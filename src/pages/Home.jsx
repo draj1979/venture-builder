@@ -20,12 +20,11 @@ const Home = () => {
             />
             <section className="hero-wrapper bg-grid">
                 <FadeIn className="hero-copy">
-                    <p className="eyebrow">Digital Transformation with AI</p>
                     <h1 className="hero-headline">
-                        Your Next Employee Doesn't Need a Salary.
+                        Your Entire Business. Powered by AI.
                     </h1>
                     <p className="hero-subline">
-                        Meet your AI sales and customer support team. Always available, always responding, always working.
+                        From finding customers to managing operations, we bring intelligent AI to every part of your business.
                     </p>
                     <div className="hero-cta-group">
                         <Link to="/solutions" className="btn btn-primary">Explore Solutions</Link>
