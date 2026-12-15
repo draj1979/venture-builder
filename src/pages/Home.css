@@ -24,8 +24,8 @@
     z-index: -1;
     pointer-events: none;
     background-image:
-        linear-gradient(to right, #2b3a52 1px, transparent 1px),
-        linear-gradient(to bottom, #2b3a52 1px, transparent 1px);
+        linear-gradient(to right, rgb(43 58 82 / 35%) 1px, transparent 1px),
+        linear-gradient(to bottom, rgb(43 58 82 / 35%) 1px, transparent 1px);
     background-size: 56px 56px;
     -webkit-mask-image: linear-gradient(to bottom, #000 40%, transparent);
     mask-image: linear-gradient(to bottom, #000 40%, transparent);
