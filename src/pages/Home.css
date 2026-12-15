@@ -7,14 +7,32 @@
     background-size: 56px 56px;
 }
 
+.hero-wrapper {
+    position: relative;
+    isolation: isolate;
+}
+
+/* Grid lives on a pseudo-element so only the grid fades, not the hero content */
 .hero-wrapper.bg-grid {
-    /* fade the grid out so it does not compete with the content */
+    background-image: none;
+}
+
+.hero-wrapper.bg-grid::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-image:
+        linear-gradient(to right, #2b3a52 1px, transparent 1px),
+        linear-gradient(to bottom, #2b3a52 1px, transparent 1px);
+    background-size: 56px 56px;
     -webkit-mask-image: linear-gradient(to bottom, #000 40%, transparent);
     mask-image: linear-gradient(to bottom, #000 40%, transparent);
 }
 
 @media (max-width: 767px) {
-    .hero-wrapper.bg-grid {
+    .hero-wrapper.bg-grid::before {
         -webkit-mask-image: none;
         mask-image: none;
     }
