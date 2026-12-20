@@ -8,11 +8,18 @@ export const products = [
     url: "https://www.boliye.world",
   },
   {
-    name: "SmartLeads",
+    name: "Setu",
     category: "WhatsApp AI",
     problem: "Customers message on WhatsApp at all hours, and slow replies send them elsewhere.",
     description: "A WhatsApp-based AI agent platform that handles sales and customer support enquiries.",
-    url: "https://www.smartleads.in",
+    url: "https://www.gosetu.co",
+  },
+  {
+    name: "Smartleads",
+    category: "Lead Generation",
+    problem: "Finding businesses that are likely to buy your products can take time and effort.",
+    description: "A SaaS platform that helps businesses find potential buyers for their products.",
+    url: "https://smartleads.in",
   },
   {
     name: "StaffStream",
