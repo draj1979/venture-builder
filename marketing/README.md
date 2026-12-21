@@ -14,7 +14,7 @@ Closed out 2026-12-21. This file records what exists, how it works and how to op
 | `kartavya-flyer-mobile-turquoise.png` | 1080x1920 | Turquoise variant |
 | `kartavyav1.png` | 1080x1920 | Default: light mobile. CTA: register at www.kartavyatech.com for free credits instantly |
 | `kartavyav2.png` | 1080x1920 | Same as v1 in dark theme |
-| `kartavyav3.png` | 1080x1920 | Full white, playful, sober coloured icons, original logo with name beside it |
+| `kartavyav3.png` | 1080x1920 | DEFAULT TEMPLATE for the daily routine. Full white, playful, sober coloured icons, original logo with name beside it |
 
 Naming from now on: `<name>v<N>` (kartavyav1, boliyev1, staffstreamv2), light background + mobile layout by default.
 

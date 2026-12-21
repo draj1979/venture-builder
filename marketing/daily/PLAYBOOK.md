@@ -23,10 +23,11 @@ Goal: every day create ONE feed post (1080x1350) + ONE Story (1080x1920) and pub
 Never repeat the same headline within 30 days (check `log.md`).
 
 ## 3. Design rules
-- Start from the existing sources in `marketing/src/` (`flyer-capabilities-*.html` for 4:5, `flyer-mobile*.html` for 9:16). Copy to `marketing/daily/YYYY-MM-DD/` and change only the content/colour.
-- Rotate themes: dark navy+magenta/indigo, white, light lavender, turquoise. Do not use the same theme two days in a row.
-- Large readable type (headline >= 60px on 4:5, body >= 24px; >= 28px on 9:16). Slim CTA bar with the phone number.
-- Logo: original colours on light backgrounds; on dark/gradient backgrounds render it white with `filter: brightness(0) invert(1)`. NEVER put the logo in a white circle.
+- DEFAULT TEMPLATE (owner decision 2026-12-21): `marketing/src/kartavyav3.html` (preview `marketing/kartavyav3.png`). Every daily Story uses it (1080x1920): full white background, playful theme (tilted bordered cards with offset colour shadows, soft rounded icon tiles, yellow squiggle highlight, confetti dots, sticker on the CTA), sober coloured icons (teal, blue, amber, violet, rose, green), original-colour logo with the name right beside it. Copy it to `marketing/daily/YYYY-MM-DD/` and change only the content (headline, cards, icons). Always use the white playful look; do not rotate themes.
+- The daily feed post (1080x1350) uses the same style, adapted to 4:5 by tightening spacing and reducing the number of cards. It must look like the same family as the Story.
+- Default CTA bar (owner-approved): "Register today. Get free credits instantly." with www.kartavyatech.com and the "FREE CREDITS" sticker; phone 77956 91794 in the footer. This offer comes from the owner, not the repo files. A post may swap in a different CTA (for example a call CTA) only if the content type calls for it.
+- Large readable type (headline >= 60px on 4:5, body >= 24px; >= 28px on 9:16). Keep the CTA bar prominent.
+- Logo: original colours on the white background (no invert filter). NEVER put the logo in a white circle.
 - Fonts: Plus Jakarta Sans or Inter via Google Fonts. Keep everything inside the frame.
 - Render with headless Chrome:
   `"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --disable-gpu --hide-scrollbars --force-device-scale-factor=1 --window-size=1080,1350 --virtual-time-budget=8000 --screenshot=OUT.png file://SRC.html` (use 1080,1920 for the Story).
