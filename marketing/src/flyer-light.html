@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kartavya Technology Flyer (Light)</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #fbf9ff;
+    --ink: #1a1433;
+    --muted: #5f5a7a;
+    --line: #e4def2;
+    --magenta: #c026a3;
+    --indigo: #4a36b8;
+    --grad: linear-gradient(135deg, #d12ab0 0%, #7a2fb4 50%, #4a36b8 100%);
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1080px; height: 1350px; background: var(--bg); }
+  body { font-family: 'Inter', system-ui, sans-serif; color: var(--ink); position: relative; overflow: hidden; }
+
+  .top-band { position: absolute; top: 0; left: 0; right: 0; height: 14px; background: var(--grad); }
+  .wash { position: absolute; top: -200px; right: -200px; width: 640px; height: 640px; border-radius: 50%;
+          background: radial-gradient(circle, rgba(192,38,163,0.13), rgba(74,54,184,0.06) 60%, transparent 70%); }
+  .ring { position: absolute; top: 40px; right: 40px; width: 260px; height: 260px;
+          background: url(logo.png) center/contain no-repeat; opacity: 0.9; }
+
+  .page { position: relative; padding: 70px 72px 48px; height: 100%; display: flex; flex-direction: column; }
+
+  .brand { font-size: 22px; font-weight: 700; letter-spacing: 3px; text-transform: uppercase; color: var(--indigo); }
+  .brand span { display: block; font-size: 15px; font-weight: 500; letter-spacing: 2px; color: var(--muted); margin-top: 6px; }
+
+  h1 { font-family: 'Fraunces', Georgia, serif; font-size: 82px; line-height: 1.04; font-weight: 700; letter-spacing: -2px; margin-top: 84px; max-width: 800px; }
+  h1 em { font-style: italic; background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; padding-right: 6px; }
+  .sub { margin-top: 20px; font-size: 24px; line-height: 1.45; color: var(--muted); max-width: 760px; }
+
+  .list { margin-top: 36px; border-top: 2px solid var(--ink); }
+  .row { display: grid; grid-template-columns: 64px 330px 1fr; align-items: center; padding: 17px 0; border-bottom: 1px solid var(--line); }
+  .n { font-family: 'Fraunces', serif; font-size: 26px; font-weight: 600; color: var(--magenta); }
+  .name { font-size: 31px; font-weight: 800; letter-spacing: -0.6px; }
+  .name small { display: block; font-size: 12.5px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: var(--indigo); margin-top: 4px; }
+  .d { font-size: 20px; line-height: 1.4; color: var(--muted); }
+
+  .cta { margin-top: auto; background: var(--ink); color: #fff; border-radius: 26px; padding: 28px 38px;
+         display: flex; align-items: center; justify-content: space-between; }
+  .cta .l { font-size: 19px; font-weight: 500; color: #cfc8ee; }
+  .cta .num { font-size: 62px; font-weight: 800; letter-spacing: -1px; line-height: 1.08; margin-top: 4px; }
+  .cta .num span { background: linear-gradient(90deg, #f06ad8, #9a85ff); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .icon { width: 96px; height: 96px; border-radius: 50%; background: var(--grad); display: grid; place-items: center; }
+  .icon svg { width: 44px; height: 44px; }
+
+  footer { margin-top: 22px; display: flex; justify-content: space-between; font-size: 18px; color: var(--muted); }
+  footer b { color: var(--ink); font-weight: 600; }
+</style>
+</head>
+<body>
+  <div class="top-band"></div><div class="wash"></div><div class="ring"></div>
+  <div class="page">
+    <div class="brand">Kartavya Technology<span>AI for Indian Business</span></div>
+
+    <h1>Your entire business, <em>powered by AI.</em></h1>
+    <p class="sub">From finding customers to managing operations, we bring intelligent AI to every part of your business.</p>
+
+    <section class="list">
+      <div class="row"><div class="n">01</div><div class="name">Boliye<small>Voice AI</small></div><div class="d">Answers sales and support calls, so no enquiry is missed.</div></div>
+      <div class="row"><div class="n">02</div><div class="name">Setu<small>WhatsApp AI</small></div><div class="d">An AI agent that replies to your customers on WhatsApp at any hour.</div></div>
+      <div class="row"><div class="n">03</div><div class="name">Smartleads<small>Lead Generation</small></div><div class="d">Find businesses that are likely to buy your products.</div></div>
+      <div class="row"><div class="n">04</div><div class="name">StaffStream<small>AI OS for Business</small></div><div class="d">A light, AI-native alternative to ERP, CRM and Tally.</div></div>
+      <div class="row"><div class="n">05</div><div class="name">BuzzPilot<small>Instagram AI</small></div><div class="d">Writes your posts and designs ads. Publishes after your approval.</div></div>
+      <div class="row"><div class="n">06</div><div class="name">DPDP Compliance<small>Compliance</small></div><div class="d">Get compliant with India's DPDP Act within a day.</div></div>
+    </section>
+
+    <section class="cta">
+      <div>
+        <div class="l">Ready to bring AI into your business?</div>
+        <div class="num">Call <span>77956 91794</span></div>
+      </div>
+      <div class="icon"><svg viewBox="0 0 24 24" fill="#fff"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></svg></div>
+    </section>
+
+    <footer><b>www.kartavyatech.com</b><span>Kartavya Technology · Inferex Pvt Ltd</span></footer>
+  </div>
+</body>
+</html>
