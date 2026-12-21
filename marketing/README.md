@@ -13,6 +13,7 @@ Closed out 2026-12-21. This file records what exists, how it works and how to op
 | `kartavya-flyer-mobile.png` | 1080x1920 | Purple gradient, mobile screen |
 | `kartavya-flyer-mobile-turquoise.png` | 1080x1920 | Turquoise variant |
 | `kartavyav1.png` | 1080x1920 | Default: light mobile. CTA: register at www.kartavyatech.com for free credits instantly |
+| `kartavyav2.png` | 1080x1920 | Same as v1 in dark theme |
 
 Naming from now on: `<name>v<N>` (kartavyav1, boliyev1, staffstreamv2), light background + mobile layout by default.
 
@@ -47,3 +48,4 @@ Older assets (reseller flyers, WhatsApp posts, e-brochure) were already here and
 - Local session cron `cfd10ccd` was deleted so nothing double-posts.
 - AWS: private S3 bucket `kartavya-marketing-flyers-170202974851` (ap-south-1, account 170202974851) holds the 7 flyers under `flyers/`. It is no longer needed for the daily flow. Delete it if you want to stop any cost.
 - 2026-12-21 history: the first cloud run was blocked by the network policy and did not post. The Boliye spotlight was published manually from the laptop (feed 17989535310132697, Story 17944098819408908). A later cloud re-run correctly detected it was live and did not re-post.
+- Content rule: never promise DPDP compliance "within a day" (or any timeline). Older flyers and `src/data/products.js` still carry that line; they were not changed.

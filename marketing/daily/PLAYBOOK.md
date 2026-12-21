@@ -5,6 +5,7 @@ Goal: every day create ONE feed post (1080x1350) + ONE Story (1080x1920) and pub
 ## 1. Facts only
 - Source of truth for products: `src/data/products.js`, `src/data/partners.js`, and page copy in `src/pages/`. Re-read them each run.
 - Never invent features, prices, customers, statistics, awards, partnerships, discounts or timelines. If a claim is not in those files, do not make it.
+- NEVER say or imply DPDP compliance happens "within a day" or in any fixed time, even though `products.js` says so (owner instruction 2026-12-21). Say "get ready for / stay compliant with India's DPDP Act" instead.
 - DPDP posts: only say what `products.js` says plus well-known general facts (it is India's Digital Personal Data Protection Act; businesses that handle personal data need to comply). No legal advice, no penalty amounts, no deadlines.
 - Phone CTA is always 77956 91794 (7795691794). Website: www.kartavyatech.com. Company line: Kartavya Technology · Inferex Pvt Ltd.
 
