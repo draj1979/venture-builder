@@ -12,7 +12,6 @@ Closed out 2026-12-21. This file records what exists, how it works and how to op
 | `kartavya-flyer-capabilities-white.png` | 1080x1350 | White, capabilities |
 | `kartavya-flyer-mobile.png` | 1080x1920 | Purple gradient, mobile screen |
 | `kartavya-flyer-mobile-turquoise.png` | 1080x1920 | Turquoise variant |
-
 | `kartavyav1.png` | 1080x1920 | Default: light mobile. CTA: register at www.kartavyatech.com for free credits instantly |
 
 Naming from now on: `<name>v<N>` (kartavyav1, boliyev1, staffstreamv2), light background + mobile layout by default.
