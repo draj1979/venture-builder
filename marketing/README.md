@@ -13,6 +13,10 @@ Closed out 2026-12-21. This file records what exists, how it works and how to op
 | `kartavya-flyer-mobile.png` | 1080x1920 | Purple gradient, mobile screen |
 | `kartavya-flyer-mobile-turquoise.png` | 1080x1920 | Turquoise variant |
 
+| `kartavyav1.png` | 1080x1920 | Default: light mobile. CTA: register at www.kartavyatech.com for free credits instantly |
+
+Naming from now on: `<name>v<N>` (kartavyav1, boliyev1, staffstreamv2), light background + mobile layout by default.
+
 Older assets (reseller flyers, WhatsApp posts, e-brochure) were already here and are untouched.
 
 - Sources: `marketing/src/*.html` plus `logo.png` and `base.css`. Edit the HTML, then re-render.
