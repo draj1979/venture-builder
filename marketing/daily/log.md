@@ -4,3 +4,4 @@
 |---|---|---|---|---|---|---|
 | 2026-12-21 | Manual batch | Six jobs your business can hand to AI | All | 5 feed posts | turquoise ok, purple unclear | first batch, see chat |
 | 2026-12-21 | Product spotlight (Mon, cloud) | Every missed call can be a missed sale | Boliye | NOT POSTED | NOT POSTED | FAILED: cloud sandbox network policy blocks www.kartavyatech.com and graph.facebook.com (proxy 403). Images rendered, verified and pushed to public/daily/2026-12-21/. Allow those hosts in the environment, then publish. |
+| 2026-12-21 | Product spotlight (Mon, cloud re-run 05:18 UTC) | Every missed call can be a missed sale | Boliye | Already live: 17989535310132697 (posted 03:19 UTC) | Already live: 17944098819408908 (03:19 UTC) | Earlier FAILED row superseded: both items were published at 03:19 UTC. Verified via Graph API; no re-post to avoid duplicates. |
