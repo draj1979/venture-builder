@@ -52,6 +52,8 @@ The cloud agent has NO Instagram/AWS MCP tools and no Chrome by default. Differe
   1. Feed: `POST /{IG_USER_ID}/media` with `image_url` and `caption` → `creation_id`; poll `GET /{creation_id}?fields=status_code` until `FINISHED` (up to ~2 min); then `POST /{IG_USER_ID}/media_publish` with `creation_id`.
   2. Story: `POST /{IG_USER_ID}/media` with `image_url` and `media_type=STORIES` → poll → `media_publish`.
   3. Before any retry, `GET /{IG_USER_ID}/media?fields=id,timestamp,caption&limit=5` to confirm the post did not already appear. Retry each step at most once.
+- Image URLs must be the plain public `https://www.kartavyatech.com/daily/...` URLs (they publish reliably; long signed URLs often fail the first time).
+- Project overview: `marketing/README.md`.
 - Log to `marketing/daily/log.md` (commit and push it with the images). Quota: check `GET /{IG_USER_ID}/content_publishing_limit` first.
 
 ## 6. Stop conditions
