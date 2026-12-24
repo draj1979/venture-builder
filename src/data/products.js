@@ -42,4 +42,11 @@ export const products = [
     description: "A platform where small businesses can get their DPDP compliance done within a day.",
     url: "https://dpdp.kartavyatech.com",
   },
+  {
+    name: "Saajha",
+    category: "Affiliate Growth",
+    problem: "Businesses want to grow through referrals, but tracking partners, leads and commission is hard to do fairly.",
+    description: "An affiliate platform that turns customers and partners into a sales channel, with automatic commission and TDS, a WhatsApp bot and voice chat.",
+    url: "https://saajha.kartavyatech.com",
+  },
 ];
