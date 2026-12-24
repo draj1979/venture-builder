@@ -63,9 +63,9 @@ const Contact = () => {
                             <div className="info-card">
                                 <h3>Registered Address</h3>
                                 <p>B-Hive, 27th Main, HSR, Bangalore-560102</p>
-                                <a href="tel:+918031732375" className="info-link phone-link">
+                                <a href="tel:080-64345206" className="info-link phone-link">
                                     <FaPhone aria-hidden="true" />
-                                    +91 80317 32375
+                                    080-64345206
                                 </a>
                             </div>
 
