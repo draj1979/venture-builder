@@ -8,3 +8,4 @@
 | 2026-12-22 | Customer problem (Tue, cloud) | Slow replies send customers elsewhere | Setu | 18107224325532943 (https://www.instagram.com/p/DhPNWT9jZKX/) | 18140673904647656 | Posted first try, no errors. |
 | 2026-12-23 | AI tip (Wed, cloud) | Start AI with your most-asked questions | Generic (Boliye/Setu implied) | 18217662232364825 (https://www.instagram.com/p/DhRyLCbjVvL/) | 18215783923318032 | Feed publish hit 'Media ID is not available' once; confirmed no post appeared, retried once, OK. Story first try. |
 | 2026-12-24 | Product spotlight (Thu, cloud) | Spend less time hunting for buyers | Smartleads | 18089404082356276 (https://www.instagram.com/p/DhUW6OOjf_6/) | 18028456496723758 | Posted first try, no errors. |
+| 2026-12-25 | DPDP awareness (Fri, cloud) | Get ready for India's DPDP Act | DPDP Compliance | 17920877571555391 (https://www.instagram.com/p/DhW7tEEDQNA/) | 17916082341597954 | Posted first try, no errors. |
