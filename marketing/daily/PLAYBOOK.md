@@ -22,6 +22,8 @@ Goal: every day create ONE feed post (1080x1350) + ONE Story (1080x1920) and pub
 
 Never repeat the same headline within 30 days (check `log.md`).
 
+**Affiliate mention (owner decision 2026-12-26):** every daily feed post and Story also announces the Kartavya Affiliate Program, as a small amber card ("NEW · AFFILIATE PROGRAM") above the CTA bar, plus a 2-3 line block in the caption. Re-read `src/pages/Affiliates.jsx` each run and use only its facts: anyone in India with 1,000+ followers on any social media platform can apply; earn a commission every month on each customer referred; free to join. Point to www.kartavyatech.com/affiliates (the phone CTA stays 77956 91794). Do not state the commission percentage, payout amounts or income claims. The product behind it is Saajha. Reference render: `marketing/daily/2026-12-26/` (copy its `.aff` CSS and markup). On Mon/Thu/Fri the content card count may drop to 2 to make room.
+
 ## 3. Design rules
 - DEFAULT TEMPLATE (owner decision 2026-12-21): `marketing/src/kartavyav3.html` (preview `marketing/kartavyav3.png`). Every daily Story uses it (1080x1920): full white background, playful theme (tilted bordered cards with offset colour shadows, soft rounded icon tiles, yellow squiggle highlight, confetti dots, sticker on the CTA), sober coloured icons (teal, blue, amber, violet, rose, green), original-colour logo with the name right beside it. Copy it to `marketing/daily/YYYY-MM-DD/` and change only the content (headline, cards, icons). Always use the white playful look; do not rotate themes.
 - The daily feed post (1080x1350) uses the same style, adapted to 4:5 by tightening spacing and reducing the number of cards. It must look like the same family as the Story.
