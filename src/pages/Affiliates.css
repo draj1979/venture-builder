@@ -1,0 +1,121 @@
+/* Affiliates.css — .steps-grid, .step-num and .cta-box come from HowItWorks.css, which is bundled globally */
+.affiliate-header {
+    max-width: 800px;
+    margin-bottom: 4rem;
+}
+
+.affiliate-title {
+    font-size: clamp(2.25rem, 7vw, 3.5rem);
+    margin: 0.75rem 0 1.5rem;
+    letter-spacing: -1px;
+}
+
+.affiliate-lead {
+    font-size: 1.25rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+.affiliate-cta-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.affiliate-cta-center {
+    justify-content: center;
+}
+
+.affiliate-cta-group .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.affiliate-section {
+    margin-bottom: 5rem;
+}
+
+.affiliate-heading {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+}
+
+.qualify-box {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+    padding: 2rem;
+}
+
+.qualify-box h3 {
+    font-size: 1.35rem;
+    margin-bottom: 0.75rem;
+}
+
+.qualify-box p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+.qualify-box .qualify-stat {
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 1;
+    color: var(--accent-light);
+}
+
+@media (min-width: 768px) {
+    .qualify-box {
+        flex-direction: row;
+        align-items: center;
+        gap: 3rem;
+        padding: 2.5rem;
+    }
+}
+
+.affiliate-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+@media (min-width: 640px) {
+    .affiliate-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 1024px) {
+    .affiliate-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.affiliate-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius);
+    padding: 1.75rem;
+}
+
+.affiliate-card h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.75rem;
+}
+
+.affiliate-card p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+}
+
+.affiliate-note {
+    margin-top: 1.5rem;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+}

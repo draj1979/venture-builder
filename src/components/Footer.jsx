@@ -16,6 +16,7 @@ const Footer = () => {
                         <h4 className="footer-heading">Company</h4>
                         <Link to="/solutions" className="footer-link">Solutions</Link>
                         <Link to="/how-it-works" className="footer-link">How It Works</Link>
+                        <Link to="/affiliates" className="footer-link">Affiliate Program</Link>
                         <Link to="/about" className="footer-link">About</Link>
                         <Link to="/contact" className="footer-link">Contact</Link>
                     </nav>

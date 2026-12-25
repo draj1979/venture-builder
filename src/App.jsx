@@ -4,6 +4,7 @@ import Home from './pages/Home';
 import Solutions from './pages/Solutions';
 import HowItWorks from './pages/HowItWorks';
 import About from './pages/About';
+import Affiliates from './pages/Affiliates';
 import ScrollToTop from './components/ScrollToTop';
 
 import Contact from './pages/Contact';
@@ -20,6 +21,7 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/solutions" element={<Solutions />} />
           <Route path="/how-it-works" element={<HowItWorks />} />
+          <Route path="/affiliates" element={<Affiliates />} />
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/terms-of-use" element={<TermsOfUse />} />
