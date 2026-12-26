@@ -7,7 +7,7 @@ Goal: every day create ONE feed post (1080x1350) + ONE Story (1080x1920) and pub
 - Never invent features, prices, customers, statistics, awards, partnerships, discounts or timelines. If a claim is not in those files, do not make it.
 - NEVER say or imply DPDP compliance happens "within a day" or in any fixed time, even though `products.js` says so (owner instruction 2026-12-21). Say "get ready for / stay compliant with India's DPDP Act" instead.
 - DPDP posts: only say what `products.js` says plus well-known general facts (it is India's Digital Personal Data Protection Act; businesses that handle personal data need to comply). No legal advice, no penalty amounts, no deadlines.
-- Phone CTA is always 77956 91794 (7795691794). Website: www.kartavyatech.com. Company line: Kartavya Technology · Inferex Pvt Ltd.
+- NO phone number in posts or captions (owner decision 2026-12-26; replaces the old 77956 91794 CTA and "Call" footer). Use the website only: www.kartavyatech.com. Footer left side may carry a short note (e.g. TDS note) or be omitted. Company line: Kartavya Technology · Inferex Pvt Ltd.
 
 ## 2. Content rotation (by weekday, Asia/Kolkata)
 | Day | Type | Notes |
@@ -22,7 +22,12 @@ Goal: every day create ONE feed post (1080x1350) + ONE Story (1080x1920) and pub
 
 Never repeat the same headline within 30 days (check `log.md`).
 
-**Affiliate mention (owner decision 2026-12-26):** every daily feed post and Story also announces the Kartavya Affiliate Program, as a small amber card ("NEW · AFFILIATE PROGRAM") above the CTA bar, plus a 2-3 line block in the caption. Re-read `src/pages/Affiliates.jsx` each run and use only its facts: anyone in India with 1,000+ followers on any social media platform can apply; earn a commission every month on each customer referred; free to join. Point to www.kartavyatech.com/affiliates (the phone CTA stays 77956 91794). Do not state the commission percentage, payout amounts or income claims. The product behind it is Saajha. Reference render: `marketing/daily/2026-12-26/` (copy its `.aff` CSS and markup). On Mon/Thu/Fri the content card count may drop to 2 to make room.
+**Affiliate content (owner decisions 2026-12-26):**
+- *Every post:* keep the affiliate mention SHORT: a small amber card ("NEW · AFFILIATE PROGRAM", e.g. "Earn by referring businesses. Free to join.") above the CTA bar, plus 1-2 caption lines pointing to www.kartavyatech.com/affiliates. Do NOT mention any follower requirement (removed by the owner; anyone in India can apply).
+- *Alternate days are affiliate-only posts:* when (today - 2026-12-26) in days is even, the whole post (feed + Story) is about the affiliate program, overriding the weekday rotation. Reference render: `marketing/daily/2026-12-26-affiliate/` (headline, 3 cards: 10% monthly commission, free to join, dashboard; "LIMITED OFFER" sticker; CTA "Apply today. Free to join till 31 Dec 2026." with kartavyatech.com/affiliates). Vary headline and cards each time (never repeat a headline within 30 days) using only facts from `src/pages/Affiliates.jsx` (benefits, steps, TDS note) and these owner-approved offer facts: 10% recurring monthly commission and "free to join till 31 Dec 2026" (both appear in the owner's own earlier Instagram posts).
+- *Offer expiry:* after 31 Dec 2026 do not say "free till 31 Dec" or "limited offer" unless the owner gives a new date; fall back to "Free to join".
+- Never state income amounts or promise earnings. Always keep the footer note "TDS applies as per Indian law" on affiliate-only posts.
+- Footnote on commission: the page says the rate may change; keep "10%" only on affiliate-only posts, not on regular-day cards.
 
 ## 3. Design rules
 - DEFAULT TEMPLATE (owner decision 2026-12-21): `marketing/src/kartavyav3.html` (preview `marketing/kartavyav3.png`). Every daily Story uses it (1080x1920): full white background, playful theme (tilted bordered cards with offset colour shadows, soft rounded icon tiles, yellow squiggle highlight, confetti dots, sticker on the CTA), sober coloured icons (teal, blue, amber, violet, rose, green), original-colour logo with the name right beside it. Copy it to `marketing/daily/YYYY-MM-DD/` and change only the content (headline, cards, icons). Always use the white playful look; do not rotate themes.
@@ -36,7 +41,7 @@ Never repeat the same headline within 30 days (check `log.md`).
 - ALWAYS open each PNG with the Read tool and check: no text cut off, CTA not touching other blocks, number correct, nothing overflows. Fix and re-render. If it cannot be made clean after 3 attempts, skip posting and log why.
 
 ## 4. Caption (feed only; Stories have none)
-Hook line, 3-6 short lines of value, `📲 Call 77956 91794`, `🌐 www.kartavyatech.com`, then 5-8 relevant hashtags including #KartavyaTechnology. Max ~900 characters. No claims beyond section 1.
+Hook line, 3-6 short lines of value, `🌐 www.kartavyatech.com`, then 5-8 relevant hashtags including #KartavyaTechnology. Max ~900 characters. No claims beyond section 1.
 
 ## 5. Publishing steps
 1. Save outputs in `marketing/daily/YYYY-MM-DD/` (`feed.png`, `story.png`, sources, `caption.txt`).

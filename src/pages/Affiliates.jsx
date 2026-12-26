@@ -68,7 +68,7 @@ const steps = [
     {
         num: "02",
         title: "Share Your Profile",
-        desc: "The bot asks for your name, contact details and the social media accounts where you have followers."
+        desc: "The bot asks for your name and contact details."
     },
     {
         num: "03",
@@ -87,7 +87,7 @@ const Affiliates = () => {
         <div className="container section-padding">
             <SEO
                 title="Affiliate Program"
-                description="Earn recurring commission by referring small businesses to Kartavya Technology. Open to anyone in India with more than 1,000 followers on any social media platform."
+                description="Earn recurring commission by referring small businesses to Kartavya Technology. Open to anyone in India."
                 canonical="/affiliates"
             />
 
@@ -116,13 +116,12 @@ const Affiliates = () => {
             <section className="affiliate-section">
                 <h2 className="affiliate-heading">Who Can Apply</h2>
                 <div className="qualify-box">
-                    <p className="qualify-stat">1,000+</p>
+                    <p className="qualify-stat">Open</p>
                     <div>
-                        <h3>Followers on any social media platform</h3>
+                        <h3>Open to anyone in India</h3>
                         <p>
-                            Anyone living in India with more than 1,000 followers on Instagram, YouTube, Facebook,
-                            LinkedIn, X or any other social media platform can apply. You do not need a business
-                            or any prior experience in sales.
+                            Anyone living in India can apply. You do not need a business, a minimum number of
+                            followers or any prior experience in sales.
                         </p>
                     </div>
                 </div>
